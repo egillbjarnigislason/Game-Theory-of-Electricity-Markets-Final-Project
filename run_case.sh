@@ -18,6 +18,7 @@ CASE="${CASE:-ieee data/pglib_opf_case14_ieee.m}"
 # Soft limit in seconds. main.py only checks it BETWEEN cutting-plane iterations,
 # so keep it well below the hard -W limit (4h = 14400 s) to leave room for one long oracle solve.
 SOFT_LIMIT="${SOFT_LIMIT:-10800}"
+EXTRA_ARGS=""      # extra flags for main.py, e.g. EXTRA_ARGS="--discrete" to also run the discrete (CCE) version
 # ---------------------------------------------------------------------------
 
 cd "$LS_SUBCWD" || exit 1        # directory bsub was called from (the repo folder)
@@ -46,7 +47,7 @@ date
 # Run from RUN_DIR (gurobi.env is read from cwd); main.py and the case file are referenced by absolute path.
 REPO="$(pwd)"
 cd "$RUN_DIR"
-python -u "$REPO/main.py" "$REPO/$CASE" "$SOFT_LIMIT" > result.txt 2>&1
+python -u "$REPO/main.py" "$REPO/$CASE" "$SOFT_LIMIT" $EXTRA_ARGS > result.txt 2>&1
 STATUS=$?
 echo "main.py exited with status $STATUS"
 date

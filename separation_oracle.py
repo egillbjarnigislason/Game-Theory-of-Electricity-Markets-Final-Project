@@ -39,6 +39,7 @@ def runModel(model, addprint=False, BestObjStop=None):
         raise RuntimeError("Gurobi solver is not available in your environment.")
 
     solver.options["NonConvex"] = 2
+    solver.options["LogFile"] = "oracle_gurobi.log"   # Gurobi appends one block per oracle solve; lands in the run folder on the HPC
     if BestObjStop is not None:
         solver.options["BestObjStop"] = BestObjStop
 

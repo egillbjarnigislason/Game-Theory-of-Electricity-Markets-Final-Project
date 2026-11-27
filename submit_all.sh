@@ -8,10 +8,11 @@ mkdir -p job_out runs      # LSF will NOT create the output folder; the job fail
 
 #       case file                                   soft limit (s)   hard limit (hh:mm)
 submit() {
-    local case_file="$1" soft="$2" wall="$3"
+    local case_file="$1" soft="$2" wall="$3" extra="$4"      # extra = optional main.py flags, e.g. "--discrete"
     local name="poa_$(basename "$case_file" .m | sed 's/pglib_opf_case//; s/_.*//')"
     sed -e "s|^CASE=.*|CASE=\"${case_file}\"|" \
-        -e "s|^SOFT_LIMIT=.*|SOFT_LIMIT=${soft}|" run_case.sh \
+        -e "s|^SOFT_LIMIT=.*|SOFT_LIMIT=${soft}|" \
+        -e "s|^EXTRA_ARGS=.*|EXTRA_ARGS=\"${extra}\"|" run_case.sh \
       | bsub -J "$name" -W "$wall"
 }
 

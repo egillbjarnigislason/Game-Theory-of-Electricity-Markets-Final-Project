@@ -1,4 +1,4 @@
-import sys
+import argparse
 import time
 import random
 random.seed(10)
@@ -13,9 +13,17 @@ import finite_LP as flp
 import separation_oracle as so
 
 
-# usage: python main.py [case file] [time limit in seconds]   (defaults below are used if not given)
-ieee_file = sys.argv[1] if len(sys.argv) > 1 else "ieee data/pglib_opf_case30_ieee.m"
-max_time_in_seconds = float(sys.argv[2]) if len(sys.argv) > 2 else 200
+# usage: python main.py [case file] [time limit in seconds] [--discrete]   (defaults below are used if not given)
+parser = argparse.ArgumentParser()
+parser.add_argument("case_file", nargs="?", default="ieee data/pglib_opf_case30_ieee.m")
+parser.add_argument("time_limit", nargs="?", type=float, default=200)
+parser.add_argument("--discrete", "--cce", dest="discrete", action="store_true",
+                    help="also run the discrete bid space version (CCE LP); default: skipped, only the continuous bid space PoA bound runs")
+args = parser.parse_args()
+
+ieee_file = args.case_file
+max_time_in_seconds = args.time_limit
+include_discrete_bid_model = args.discrete
 accuracy = 10**-2
 starting_H_subset_size = 10 
 minimum_bid_val = 10**-3
@@ -93,6 +101,11 @@ separation_oracle_model = so.create_separation_oracle(case, min_a, max_a, min_b,
 poa_bound = float('inf')
 start_time = time.time()
 
+# per-iteration bounds, written next to result.txt (the HPC job runs inside the run folder)
+bounds_file = "iteration_bounds.csv"
+with open(bounds_file, "w") as f:
+    f.write("iteration,elapsed_s,omega,lower_bound_p,val,oracle_bound,iteration_upper_bound,best_upper_bound\n")
+
 while epsilon < val and time.time() - start_time < max_time_in_seconds:
     k += 1
     print("Iteration: ", k)
@@ -109,6 +122,8 @@ while epsilon < val and time.time() - start_time < max_time_in_seconds:
     print("POA bound from iteration: ", p + objective_upper_bound / C(a_star))
     poa_bound = min(poa_bound, p + objective_upper_bound / C(a_star))
     print("Current best POA bound: ", poa_bound)
+    with open(bounds_file, "a") as f:
+        f.write(f"{k},{time.time() - start_time:.1f},{w},{p},{val},{objective_upper_bound},{p + objective_upper_bound / C(a_star)},{poa_bound}\n")
 
 
     H_subset.add(new_a)
@@ -137,8 +152,11 @@ def run_discrete_bid_model():
     )
     print("CCE poa_bound (under discrete bid set): ", p)
 
-start_time = time.time()
-dbm_thread = threading.Thread(target=run_discrete_bid_model, daemon=True)
-dbm_thread.start()
-dbm_thread.join(max_time_in_seconds)
-print("Discrete bid model finished in ", time.time() - start_time, " seconds")
+if include_discrete_bid_model:
+    start_time = time.time()
+    dbm_thread = threading.Thread(target=run_discrete_bid_model, daemon=True)
+    dbm_thread.start()
+    dbm_thread.join(max_time_in_seconds)
+    print("Discrete bid model finished in ", time.time() - start_time, " seconds")
+else:
+    print("Discrete bid space version (CCE) skipped (pass --discrete to include it).")
