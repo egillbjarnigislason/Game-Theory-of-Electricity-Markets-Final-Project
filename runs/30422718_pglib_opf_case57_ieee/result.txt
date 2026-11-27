@@ -1,0 +1,30 @@
+Case loaded:  pglib_opf_case57_ieee
+Iteration:  1
+Val:  3275.4623023368986 Objective upper bound:  3579.4040292998034
+POA bound from iteration:  1.2151731905485583
+Current best POA bound:  1.2151731905485583
+Iteration:  2
+Val:  3343.4198462020067 Objective upper bound:  26408.50378088196
+POA bound from iteration:  1.9400047713580197
+Current best POA bound:  1.2151731905485583
+Iteration:  3
+Val:  675.8384871339586 Objective upper bound:  2976.819807538268
+POA bound from iteration:  1.2748990556633282
+Current best POA bound:  1.2151731905485583
+Iteration:  4
+Val:  398.0770883092191 Objective upper bound:  1958.7554471455733
+POA bound from iteration:  1.2551772467182973
+Current best POA bound:  1.2151731905485583
+Iteration:  5
+Val:  347.7890336021155 Objective upper bound:  351.69755525189976
+POA bound from iteration:  1.2105757764386216
+Current best POA bound:  1.2105757764386216
+Iteration:  6
+Val:  1.5926500573332305 Objective upper bound:  1.5926664872749825
+POA bound from iteration:  1.2020017491770811
+Current best POA bound:  1.2020017491770811
+poa_bound (using epsilon):  1.2119559472941892
+poa_bound (using actual violation):  1.202001748704589
+Iterations:  6
+Main algorithm finished in  245.81207156181335  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).
