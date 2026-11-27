@@ -33,6 +33,8 @@ max_b = max(120, max_coefficient_for_bid * max([case.gencost[g].params[-2] for g
 
 #print(case)
 
+print("Case loaded: ", case.name)
+
 m = build_constraints(case)
 
 #m.pprint()
@@ -121,6 +123,7 @@ else:
     print("Time limit reached before convergence; no PoA bound is certified.")
 
 print("Iterations: ", k)
+print("Main algorithm finished in ", time.time() - start_time, " seconds")
 
 
 def run_discrete_bid_model():
@@ -134,8 +137,8 @@ def run_discrete_bid_model():
     )
     print("CCE poa_bound (under discrete bid set): ", p)
 
-
+start_time = time.time()
 dbm_thread = threading.Thread(target=run_discrete_bid_model, daemon=True)
 dbm_thread.start()
 dbm_thread.join(max_time_in_seconds)
-
+print("Discrete bid model finished in ", time.time() - start_time, " seconds")
