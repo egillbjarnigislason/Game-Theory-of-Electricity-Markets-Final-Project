@@ -1,6 +1,7 @@
 import sys
 import time
 import random
+random.seed(10)
 import threading
 
 from read_ieee_case import read_case
@@ -13,7 +14,7 @@ import separation_oracle as so
 
 
 # usage: python main.py [case file] [time limit in seconds]   (defaults below are used if not given)
-ieee_file = sys.argv[1] if len(sys.argv) > 1 else "ieee data/pglib_opf_case14_ieee.m"
+ieee_file = sys.argv[1] if len(sys.argv) > 1 else "ieee data/pglib_opf_case30_ieee.m"
 max_time_in_seconds = float(sys.argv[2]) if len(sys.argv) > 2 else 200
 accuracy = 10**-2
 starting_H_subset_size = 10 
@@ -87,6 +88,7 @@ p = 1
 v = 1
 flpModel = flp.create_finite_LP(case, a_star, C, c, H_subset)
 separation_oracle_model = so.create_separation_oracle(case, min_a, max_a, min_b, max_b, a_star, C, c)
+poa_bound = float('inf')
 start_time = time.time()
 
 while epsilon < val and time.time() - start_time < max_time_in_seconds:
@@ -98,15 +100,23 @@ while epsilon < val and time.time() - start_time < max_time_in_seconds:
     (w, p) = golden_search(rho_of_omega, omega_left, omega_right)
     (p, v) = flp.solve_finite_LP(flpModel, w)
 
-    (new_a, val) = so.separation_oracle(separation_oracle_model, p, v, w, epsilon)
-    print("Val: ", val)
+    (new_a, val, objective_upper_bound) = so.separation_oracle(
+        separation_oracle_model, p, v, w, epsilon
+    )
+    print("Val: ", val, "Objective upper bound: ", objective_upper_bound)
+    print("POA bound from iteration: ", p + objective_upper_bound / C(a_star))
+    poa_bound = min(poa_bound, p + objective_upper_bound / C(a_star))
+    print("Current best POA bound: ", poa_bound)
+
 
     H_subset.add(new_a)
     flp.add_action_to_LP(flpModel, new_a, C, c, a_star)
 
 if val <= epsilon:
     poa_bound = p + epsilon / C(a_star)
-    print("poa_bound (under configured nodal-price bounds): ", poa_bound)
+    print("poa_bound (using epsilon): ", poa_bound)
+    poa_bound = p + val / C(a_star)
+    print("poa_bound (using actual violation): ", poa_bound)    
 else:
     print("Time limit reached before convergence; no PoA bound is certified.")
 

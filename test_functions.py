@@ -230,8 +230,12 @@ by_hand = max(violation(((a1, b1), (a2, b2))) for a1 in grid_a for b1 in grid_b 
 
 C_one = lambda bids: mc.get_social_cost(case, clear(case, bids))
 oracle = so.create_separation_oracle(case, min_a, max_a, min_b, max_b, a_true, C_one, None)
-bids, val = so.separation_oracle(oracle, p, v, w, epsilon=1e9)   # huge epsilon: solve all the way
+bids, val, objective_upper_bound = so.separation_oracle(
+    oracle, p, v, w, epsilon=1e9
+)   # huge epsilon: solve all the way
 check("the oracle's own number matches recomputing it by hand for its bid", violation(bids), val, tol=1e-2)
+check("the objective upper bound matches the optimal oracle objective",
+      objective_upper_bound, val, tol=1e-2)
 ok = val >= by_hand - 1e-2 * max(1, abs(by_hand))
 results.append(ok)
 print(f"  {'PASS' if ok else 'FAIL'}  the oracle finds at least as bad a bid as the best of {7**4} tried by hand: "

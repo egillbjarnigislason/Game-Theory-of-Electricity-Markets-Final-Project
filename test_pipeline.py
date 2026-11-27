@@ -77,8 +77,13 @@ for k in range(1, 31):
     w, _ = golden_search(rho_of_omega, omega_left, omega_right)
     p, v = flp.solve_finite_LP(lp, w)
     rho_history.append(p)
-    new_a, val = so.separation_oracle(oracle, p, v, w, epsilon)
+    new_a, val, objective_upper_bound = so.separation_oracle(
+        oracle, p, v, w, epsilon
+    )
     print(f"     iteration {k}: omega = {w:.4f}, rho = {p:.4f}, nu = {v:.4f}, violation = {val:.4f}")
+    check("oracle upper bound covers its incumbent objective",
+          objective_upper_bound >= val - 1e-5 * max(1, abs(val)),
+          f"upper bound = {objective_upper_bound:.4f}, objective = {val:.4f}")
     if val <= epsilon:
         break
     flp.add_action_to_LP(lp, new_a, C, c, a_star)
@@ -179,8 +184,13 @@ try:
     oracle_s = so.create_separation_oracle(case_sync, min_a, max_a, min_b, max_b, a_star_sync, C_s, c_s)
     p_s, v_s = flp.solve_finite_LP(lp_s, 1.0)
     p_t, v_t = flp.solve_finite_LP(lp, 1.0)
-    new_s, val_s = so.separation_oracle(oracle_s, p_s, v_s, 1.0, 1e9)
+    new_s, val_s, upper_bound_s = so.separation_oracle(
+        oracle_s, p_s, v_s, 1.0, 1e9
+    )
     check("the oracle returns one bid per generator", len(new_s) == 3, f"{len(new_s)} bids")
+    check("optimal oracle upper bound matches its objective",
+          abs(upper_bound_s - val_s) <= 1e-5 * max(1, abs(val_s)),
+          f"upper bound = {upper_bound_s:.4f}, objective = {val_s:.4f}")
     flp.add_action_to_LP(lp_s, new_s, C_s, c_s, a_star_sync)
     check("the LP, the oracle and the market all run with the SYNC unit first", True)
 except Exception as e:

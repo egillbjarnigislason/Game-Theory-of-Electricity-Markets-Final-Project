@@ -24,6 +24,15 @@ def _load_solver_solution(model, results):
     return True
 
 
+def _objective_upper_bound(results):
+    upper_bound = results.problem.upper_bound
+    if upper_bound is None:
+        raise RuntimeError(
+            "Separation oracle solve returned no objective upper bound."
+        )
+    return upper_bound
+
+
 def runModel(model, addprint=False, BestObjStop=None):
     solver = pyo.SolverFactory("gurobi")
     if not solver.available():
@@ -41,7 +50,7 @@ def runModel(model, addprint=False, BestObjStop=None):
             raise RuntimeError(
                 "Optimal separation oracle solve returned no solution."
             )
-        return model
+        return model, _objective_upper_bound(results)
     incumbent = (
         pyo.value(model.objective, exception=False) if has_solution else None
     )
@@ -50,7 +59,7 @@ def runModel(model, addprint=False, BestObjStop=None):
         and incumbent is not None
         and incumbent > BestObjStop
     ):
-        return model
+        return model, _objective_upper_bound(results)
     if BestObjStop is not None:
         solver.options.pop("BestObjStop", None)
         results = solver.solve(model, tee=addprint, load_solutions=False)
@@ -60,7 +69,7 @@ def runModel(model, addprint=False, BestObjStop=None):
                 raise RuntimeError(
                     "Optimal separation oracle solve returned no solution."
                 )
-            return model
+            return model, _objective_upper_bound(results)
     raise RuntimeError(
         f"Separation oracle solve failed: {termination}. Check the KKT model."
     )
@@ -396,7 +405,7 @@ def separation_oracle(model, p, v, w, epsilon):
     model.v = v
     model.w = w
 
-    model = runModel(model, BestObjStop=epsilon)
+    model, objective_upper_bound = runModel(model, BestObjStop=epsilon)
     val = pyo.value(model.val)
     bid_a = [
         pyo.value(model.bid_a[i])
@@ -411,4 +420,4 @@ def separation_oracle(model, p, v, w, epsilon):
         for i in model.generators
     ]
     new_action = tuple((bid_a[i], bid_b[i]) for i in model.generators)
-    return new_action, val
+    return new_action, val, objective_upper_bound
