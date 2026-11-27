@@ -1,0 +1,10 @@
+Case loaded:  pglib_opf_case14_ieee
+Iteration:  1
+Val:  1.3980752555653453e-08 Objective upper bound:  1.3980752555653453e-08
+POA bound from iteration:  1.4414099068714405
+Current best POA bound:  1.4414099068714405
+poa_bound (using epsilon):  1.4514099068646258
+poa_bound (using actual violation):  1.4414099068714405
+Iterations:  1
+Main algorithm finished in  4.911657810211182  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).
