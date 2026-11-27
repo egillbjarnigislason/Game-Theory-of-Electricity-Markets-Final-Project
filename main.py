@@ -19,13 +19,16 @@ parser.add_argument("case_file", nargs="?", default="ieee data/pglib_opf_case30_
 parser.add_argument("time_limit", nargs="?", type=float, default=200)
 parser.add_argument("--discrete", "--cce", dest="discrete", action="store_true",
                     help="also run the discrete bid space version (CCE LP); default: skipped, only the continuous bid space PoA bound runs")
+parser.add_argument("--subset-size", dest="starting_H_subset_size", type=int, default=10,
+                    help="number of random joint bids in the initial finite set H (default 10)")
 args = parser.parse_args()
 
 ieee_file = args.case_file
 max_time_in_seconds = args.time_limit
 include_discrete_bid_model = args.discrete
 accuracy = 10**-2
-starting_H_subset_size = 10 
+# starting_H_subset_size = 10 
+starting_H_subset_size = args.starting_H_subset_size
 minimum_bid_val = 10**-3
 max_coefficient_for_bid = 10
 num_steps_for_discrete_bid = 5
