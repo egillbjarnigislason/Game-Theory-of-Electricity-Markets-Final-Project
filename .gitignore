@@ -2,3 +2,7 @@ __pycache__/
 .DS_Store
 .venv/
 runs_summary.csv
+job_out
+job_out/
+
+gurobi.env

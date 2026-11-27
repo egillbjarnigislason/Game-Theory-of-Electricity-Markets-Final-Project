@@ -1,0 +1,6 @@
+Iteration:  1
+Val:  4.7646608436480165e-08
+poa_bound (under configured nodal-price bounds):  1.119562780768301
+Iterations:  1
+Number of joint actions in the discrete bid set:  625
+CCE poa_bound (under discrete bid set):  1.1095627807728872
