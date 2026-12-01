@@ -1,7 +1,7 @@
 import os, sys
 
 # ---- set this: the modified case whose demand should be overwritten ----
-MODIFIED_FILE = "ieee data/modified cases/pglib_opf_case162_ieee_dtc_7gen.m"
+MODIFIED_FILE = "ieee data/modified cases/pglib_opf_case162_ieee_dtc_11gen.m"
 ORIGINAL_FILE = "ieee data/pglib_opf_case162_ieee_dtc.m"
 # -------------------------------------------------------------------------
 
