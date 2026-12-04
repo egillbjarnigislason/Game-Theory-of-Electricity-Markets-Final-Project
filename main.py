@@ -109,7 +109,8 @@ bounds_file = "iteration_bounds.csv"
 with open(bounds_file, "w") as f:
     f.write("iteration,elapsed_s,omega,lower_bound_p,val,oracle_bound,iteration_upper_bound,best_upper_bound\n")
 
-while epsilon < val and time.time() - start_time < max_time_in_seconds:
+certified = False
+while time.time() - start_time < max_time_in_seconds:
     k += 1
     print("Iteration: ", k)
 
@@ -128,15 +129,18 @@ while epsilon < val and time.time() - start_time < max_time_in_seconds:
     with open(bounds_file, "a") as f:
         f.write(f"{k},{time.time() - start_time:.1f},{w},{p},{val},{objective_upper_bound},{p + objective_upper_bound / C(a_star)},{poa_bound}\n")
 
+    if objective_upper_bound <= epsilon:
+        certified = True
+        break
 
     H_subset.add(new_a)
     flp.add_action_to_LP(flpModel, new_a, C, c, a_star)
 
-if val <= epsilon:
+if certified:
     poa_bound = p + epsilon / C(a_star)
     print("poa_bound (using epsilon): ", poa_bound)
-    poa_bound = p + val / C(a_star)
-    print("poa_bound (using actual violation): ", poa_bound)    
+    poa_bound = p + objective_upper_bound / C(a_star)
+    print("poa_bound (using oracle upper bound): ", poa_bound)
 else:
     print("Time limit reached before convergence; no PoA bound is certified.")
 

@@ -72,6 +72,7 @@ lp = flp.create_finite_LP(case, a_star, C, c, H_start)
 oracle = so.create_separation_oracle(case, min_a, max_a, min_b, max_b, a_star, C, c)
 
 rho_history, val = [], float("inf")
+certified = False
 for k in range(1, 31):
     rho_of_omega = lambda x: flp.solve_finite_LP(lp, x)[0]
     w, _ = golden_search(rho_of_omega, omega_left, omega_right)
@@ -80,16 +81,23 @@ for k in range(1, 31):
     new_a, val, objective_upper_bound = so.separation_oracle(
         oracle, p, v, w, epsilon
     )
-    print(f"     iteration {k}: omega = {w:.4f}, rho = {p:.4f}, nu = {v:.4f}, violation = {val:.4f}")
+    print(f"     iteration {k}: omega = {w:.4f}, rho = {p:.4f}, nu = {v:.4f}, violation = {val}")
     check("oracle upper bound covers its incumbent objective",
-          objective_upper_bound >= val - 1e-5 * max(1, abs(val)),
-          f"upper bound = {objective_upper_bound:.4f}, objective = {val:.4f}")
-    if val <= epsilon:
+          val is None or objective_upper_bound >= val - 1e-5 * max(1, abs(val)),
+          f"upper bound = {objective_upper_bound:.4f}, objective = {val}")
+    if objective_upper_bound <= epsilon:
+        certified = True
+        break
+    check("oracle returns a violating bid unless its bound certifies convergence",
+          val is not None and new_a is not None and val > epsilon,
+          f"upper bound = {objective_upper_bound:.4f}, objective = {val}")
+    if val is None or new_a is None or val <= epsilon:
         break
     flp.add_action_to_LP(lp, new_a, C, c, a_star)
 
 bound = p + epsilon / C_star
-check("the loop stops (violation below epsilon)", val <= epsilon, f"{k} iterations")
+check("the loop stops with a certified bound", certified,
+      f"upper bound = {objective_upper_bound:.4f}, epsilon = {epsilon:.4f}")
 check("the bound is at least 1 (equilibrium can't beat the optimum)", bound >= 1 - 1e-6, f"bound = {bound:.4f}")
 
 
@@ -184,12 +192,15 @@ try:
     oracle_s = so.create_separation_oracle(case_sync, min_a, max_a, min_b, max_b, a_star_sync, C_s, c_s)
     p_s, v_s = flp.solve_finite_LP(lp_s, 1.0)
     p_t, v_t = flp.solve_finite_LP(lp, 1.0)
+    cutoff = -1.0
     new_s, val_s, upper_bound_s = so.separation_oracle(
-        oracle_s, p_s, v_s, 1.0, 1e9
+        oracle_s, p_s, v_s, 1.0, cutoff
     )
     check("the oracle returns one bid per generator", len(new_s) == 3, f"{len(new_s)} bids")
-    check("optimal oracle upper bound matches its objective",
-          abs(upper_bound_s - val_s) <= 1e-5 * max(1, abs(val_s)),
+    check("the oracle incumbent reaches the early-stop cutoff", val_s > cutoff,
+          f"objective = {val_s:.4f}, cutoff = {cutoff:.4f}")
+    check("the oracle upper bound covers its incumbent",
+          upper_bound_s >= val_s - 1e-5 * max(1, abs(val_s)),
           f"upper bound = {upper_bound_s:.4f}, objective = {val_s:.4f}")
     flp.add_action_to_LP(lp_s, new_s, C_s, c_s, a_star_sync)
     check("the LP, the oracle and the market all run with the SYNC unit first", True)
@@ -202,7 +213,9 @@ out = subprocess.run([sys.executable, "main.py", "ieee data/pglib_opf_case14_iee
                      capture_output=True, text=True)
 lines = [l for l in out.stdout.splitlines() if "poa_bound" in l or "Time limit" in l]
 check("main.py finishes without crashing", out.returncode == 0, out.stderr.strip().splitlines()[-1] if out.returncode else "")
-check("main.py prints a PoA bound", any("poa_bound (under" in l for l in lines), "; ".join(lines))
+check("main.py prints a PoA bound",
+      any("poa_bound (using oracle upper bound)" in l for l in lines),
+      "; ".join(lines))
 
 
 print(f"\n{sum(results)} of {len(results)} checks passed")

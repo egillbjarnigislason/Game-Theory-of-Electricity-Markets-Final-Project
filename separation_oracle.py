@@ -33,44 +33,38 @@ def _objective_upper_bound(results):
     return upper_bound
 
 
-def runModel(model, addprint=False, BestObjStop=None):
+def runModel(model, BestObjStop, addprint=False):
     solver = pyo.SolverFactory("gurobi")
     if not solver.available():
         raise RuntimeError("Gurobi solver is not available in your environment.")
 
     solver.options["NonConvex"] = 2
     solver.options["LogFile"] = "oracle_gurobi.log"   # Gurobi appends one block per oracle solve; lands in the run folder on the HPC
-    if BestObjStop is not None:
-        solver.options["BestObjStop"] = BestObjStop
+    solver.options["BestObjStop"] = BestObjStop
+    solver.options["BestBdStop"] = BestObjStop
 
     results = solver.solve(model, tee=addprint, load_solutions=False)
     has_solution = _load_solver_solution(model, results)
     termination = results.solver.termination_condition
+    objective_upper_bound = _objective_upper_bound(results)
     if termination == pyo.TerminationCondition.optimal:
         if not has_solution:
             raise RuntimeError(
                 "Optimal separation oracle solve returned no solution."
             )
-        return model, _objective_upper_bound(results)
+        return model, objective_upper_bound, True
     incumbent = (
         pyo.value(model.objective, exception=False) if has_solution else None
     )
     if (
-        BestObjStop is not None
-        and incumbent is not None
+        objective_upper_bound <= BestObjStop
+    ):
+        return model, objective_upper_bound, has_solution
+    if (
+        incumbent is not None
         and incumbent > BestObjStop
     ):
-        return model, _objective_upper_bound(results)
-    if BestObjStop is not None:
-        solver.options.pop("BestObjStop", None)
-        results = solver.solve(model, tee=addprint, load_solutions=False)
-        termination = results.solver.termination_condition
-        if termination == pyo.TerminationCondition.optimal:
-            if not _load_solver_solution(model, results):
-                raise RuntimeError(
-                    "Optimal separation oracle solve returned no solution."
-                )
-            return model, _objective_upper_bound(results)
+        return model, objective_upper_bound, True
     raise RuntimeError(
         f"Separation oracle solve failed: {termination}. Check the KKT model."
     )
@@ -406,7 +400,12 @@ def separation_oracle(model, p, v, w, epsilon):
     model.v = v
     model.w = w
 
-    model, objective_upper_bound = runModel(model, BestObjStop=epsilon)
+    model, objective_upper_bound, has_solution = runModel(
+        model, epsilon
+    )
+    if not has_solution:
+        return None, None, objective_upper_bound
+
     val = pyo.value(model.val)
     bid_a = [
         pyo.value(model.bid_a[i])
