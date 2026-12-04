@@ -112,21 +112,22 @@ with open(bounds_file, "w") as f:
 certified = False
 while time.time() - start_time < max_time_in_seconds:
     k += 1
-    print("Elapsed time: ", time.time() - start_time, " seconds")
     print("Iteration: ", k)
 
     rho_of_omega = lambda x: flp.solve_finite_LP(flpModel, x)[0]
 
+    section_start_time = time.time()
     (w, p) = golden_search(rho_of_omega, omega_left, omega_right)
-    print("Elapsed time: ", time.time() - start_time, " seconds")
+    print("Golden search finished in ", time.time() - section_start_time, " seconds")
     print("Optimal omega: ", w, "Optimal p: ", p)
 
     (p, v) = flp.solve_finite_LP(flpModel, w)
 
+    section_start_time = time.time()
     (new_a, val, objective_upper_bound) = so.separation_oracle(
         separation_oracle_model, p, v, w, epsilon
     )
-    print("Elapsed time: ", time.time() - start_time, " seconds")
+    print("Separation oracle finished in ", time.time() - section_start_time, " seconds")
     print("Val: ", val, "Objective upper bound: ", objective_upper_bound)
     print("POA bound from iteration: ", p + objective_upper_bound / C(a_star))
     poa_bound = min(poa_bound, p + objective_upper_bound / C(a_star))

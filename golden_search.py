@@ -12,8 +12,9 @@ def golden_search(rho_of_omega, omega_left, omega_right, tol=1e-4, max_iter=200)
     rho_1 = rho_of_omega(omega_1)
     rho_2 = rho_of_omega(omega_2)
 
-    for _ in range(max_iter):
+    for i in range(max_iter):
         if omega_right - omega_left < tol:
+            print("Golden search converged after", i, "iterations.")
             break
 
         if rho_1 < rho_2:

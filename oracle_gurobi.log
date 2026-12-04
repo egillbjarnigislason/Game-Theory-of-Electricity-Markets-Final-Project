@@ -1,0 +1,713 @@
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:07:31 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x88a3beb7
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [3e-02, 4e+04]
+  QObjective range [3e-03, 3e-03]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.03s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 7.125142e+03, 523 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 7125.14152    0   58          - 7125.14152      -     -    0s
+     0     0 7125.14152    0   58          - 7125.14152      -     -    0s
+     0     0 7119.94527    0   60          - 7119.94527      -     -    0s
+     0     0 7104.51453    0   73          - 7104.51453      -     -    0s
+     0     0 7091.43969    0   69          - 7091.43969      -     -    0s
+     0     0 7091.43969    0   74          - 7091.43969      -     -    0s
+     0     0 6990.54843    0   80          - 6990.54843      -     -    0s
+     0     0 6990.54843    0   77          - 6990.54843      -     -    0s
+     0     0 6990.54843    0   77          - 6990.54843      -     -    0s
+     0     2 6990.54843    0   77          - 6990.54843      -     -    0s
+H 3391   267                     327.9433598 6303.76304  1822%  10.1    4s
+  3600   324 2618.26397  233    1  327.94336 3483.42378   962%  10.9    5s
+H 8991  1007                    3270.1518830 3428.76121  4.85%   8.1    8s
+
+Cutting planes:
+  Implied bound: 1
+  MIR: 3
+  RLT: 4
+
+Explored 9084 nodes (74846 simplex iterations) in 8.99 seconds (5.09 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 3270.15 327.943 
+
+Optimization achieved user objective limit
+Best objective 3.270151882967e+03, best bound 3.428761212371e+03, gap 4.8502%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:08:39 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x94bbe0d9
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [4e-01, 4e+04]
+  QObjective range [4e-02, 4e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.03s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 5.810796e+04, 534 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 58107.9607    0   58          - 58107.9607      -     -    0s
+     0     0 58107.9607    0   58          - 58107.9607      -     -    0s
+     0     0 58046.5252    0   84          - 58046.5252      -     -    0s
+     0     0 57815.2158    0   88          - 57815.2158      -     -    0s
+     0     0 57815.2158    0   91          - 57815.2158      -     -    0s
+     0     0 51615.4180    0  111          - 51615.4180      -     -    0s
+     0     0 51598.0855    0  103          - 51598.0855      -     -    0s
+     0     0 51598.0855    0  103          - 51598.0855      -     -    0s
+     0     2 46983.6506    0   96          - 46983.6506      -     -    0s
+H 2419   177                    -2725.761201 22706.2336   933%   9.9    3s
+* 2538   267             235    -2113.824781 22706.2336  1174%   9.8    3s
+  3317   530 16537.8268   39   44 -2113.8248 22362.1983  1158%   9.9    7s
+* 4730   944              58     -74.4042379 22362.1983      -   9.4    8s
+H 4856   896                    1991.2494440 22362.1983  1023%   9.4    8s
+H 4876   896                    2279.8342766 22362.1983   881%   9.4    8s
+
+Cutting planes:
+  MIR: 3
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 4886 nodes (46952 simplex iterations) in 8.16 seconds (4.06 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 2279.83 2279.83 1991.25 ... -2725.76
+
+Optimization achieved user objective limit
+Best objective 2.279834276601e+03, best bound 2.236219832630e+04, gap 880.8695%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:08:54 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x3dc72fb4
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-01, 4e+04]
+  QObjective range [3e-02, 3e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.05s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.593073e+04, 530 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 35930.7347    0   60          - 35930.7347      -     -    0s
+     0     0 35930.7347    0   60          - 35930.7347      -     -    0s
+     0     0 35892.7464    0   63          - 35892.7464      -     -    0s
+     0     0 35749.7175    0   71          - 35749.7175      -     -    0s
+     0     0 33717.1162    0   90          - 33717.1162      -     -    0s
+     0     0 33717.1162    0   95          - 33717.1162      -     -    0s
+     0     0 33557.2576    0   92          - 33557.2576      -     -    0s
+     0     0 33557.2576    0   96          - 33557.2576      -     -    0s
+     0     0 31905.3903    0   90          - 31905.3903      -     -    0s
+     0     2 28654.6948    0   84          - 28654.6948      -     -    0s
+  2747   183 infeasible  259               - 17789.0370      -  14.3    5s
+H 4646   264                    1054.9106676 10997.4403   942%  13.2    8s
+
+Cutting planes:
+  Gomory: 1
+  MIR: 3
+  Relax-and-lift: 1
+
+Explored 4675 nodes (63077 simplex iterations) in 8.32 seconds (3.88 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 1054.91 1054.91 
+
+Optimization achieved user objective limit
+Best objective 1.054910667619e+03, best bound 1.099744029925e+04, gap 942.4997%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:09:08 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0xb1ab1378
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-01, 4e+04]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.02s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.723243e+04, 530 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 27232.4273    0   60          - 27232.4273      -     -    0s
+     0     0 27232.4273    0   60          - 27232.4273      -     -    0s
+     0     0 27203.6354    0   63          - 27203.6354      -     -    0s
+     0     0 27095.2317    0   71          - 27095.2317      -     -    0s
+     0     0 25554.6938    0   90          - 25554.6938      -     -    0s
+     0     0 25554.6938    0   95          - 25554.6938      -     -    0s
+     0     0 25433.5347    0   92          - 25433.5347      -     -    0s
+     0     0 25433.5347    0   96          - 25433.5347      -     -    0s
+     0     0 24181.5606    0   90          - 24181.5606      -     -    0s
+     0     2 21665.0196    0   84          - 21665.0196      -     -    0s
+  3041   348 infeasible   26               - 13713.9029      -  12.1    5s
+H 4232   516                    -1352.543046 13342.9927  1087%  11.7    6s
+ 10052  3281 2432.71131   65   25 -1352.5430 7751.77404   673%   9.3   12s
+ 16828  5339 -937.04208  170   22 -1352.5430 6311.66743   567%   8.6   15s
+*18081  5684              83    -1352.541178 5744.85342   525%   8.5   16s
+*18351  5023              99    -803.4853579 5744.85342   815%   8.6   16s
+*18873  3983              60       0.0000000 5503.65171      -   8.6   16s
+ 20704  4873  627.61636   67   17    0.00000 5131.37179      -   8.8   21s
+H22482  3744                     600.3185738 4395.50027   632%   8.8   21s
+
+Cutting planes:
+  MIR: 3
+  RLT: 2
+
+Explored 22483 nodes (198992 simplex iterations) in 21.39 seconds (11.22 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 5: 600.319 4.94765e-09 -803.485 ... -1352.54
+
+Optimization achieved user objective limit
+Best objective 6.003185738464e+02, best bound 4.395500267461e+03, gap 632.1946%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:10:20 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x96a8cf14
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-01, 4e+04]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.02s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.723753e+04, 530 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 27237.5271    0   60          - 27237.5271      -     -    0s
+     0     0 27237.5271    0   60          - 27237.5271      -     -    0s
+     0     0 27208.7666    0   63          - 27208.7666      -     -    0s
+     0     0 27100.3063    0   71          - 27100.3063      -     -    0s
+     0     0 25559.3356    0   90          - 25559.3356      -     -    0s
+     0     0 25559.3356    0   95          - 25559.3356      -     -    0s
+     0     0 25438.1291    0   93          - 25438.1291      -     -    0s
+     0     0 25438.1291    0   95          - 25438.1291      -     -    0s
+     0     0 24187.4267    0   90          - 24187.4267      -     -    0s
+     0     2 21670.2399    0   84          - 21670.2399      -     -    0s
+H 2691   265                    -303.0904638 14076.1940  4744%  11.8    3s
+  4196   522     cutoff   78      -303.09046 8186.97846  2801%  10.9    5s
+H 5574   901                     501.1398676 6938.24943  1284%   9.8    6s
+
+Cutting planes:
+  MIR: 3
+  RLT: 2
+
+Explored 5656 nodes (56423 simplex iterations) in 6.12 seconds (3.54 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 501.14 501.14 -303.09 
+
+Optimization achieved user objective limit
+Best objective 5.011398675751e+02, best bound 6.713048845707e+03, gap 1239.5559%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:12:16 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x0a430e08
+Model has 5 linear objective coefficients
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e+01, 4e+04]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3240 rows and 4945 columns
+Presolve time: 0.03s
+Presolved: 1692 rows, 2537 columns, 6868 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 28 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2537 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 3.302701e+03, 501 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 3302.70119    0   54          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   54          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   31          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   57          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   64          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   64          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   63          - 3302.70119      -     -    0s
+     0     0 3302.70119    0   63          - 3302.70119      -     -    0s
+     0     2 3302.70119    0   63          - 3302.70119      -     -    0s
+  2054   137 3302.70119  136   23          - 3302.70119      -  14.4    5s
+* 3206   622              29       0.0000000 3302.70119      -  13.6    9s
+* 3207   602              30       0.0000000 3302.70119      -  13.6    9s
+* 3648   668              49    3084.6299850 3302.70119  7.07%  13.2    9s
+
+Cutting planes:
+  MIR: 1
+  Flow cover: 3
+  RLT: 6
+
+Explored 3675 nodes (49310 simplex iterations) in 9.23 seconds (6.07 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 4: 3084.63 3084.63 2.13113e-08 5.7189e-09 
+
+Optimization achieved user objective limit
+Best objective 3.084629985007e+03, best bound 3.302701185006e+03, gap 7.0696%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:12:42 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x2f9db685
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [3e-01, 4e+04]
+  QObjective range [4e-02, 4e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.03s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 4.769910e+04, 534 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 47699.1042    0   58          - 47699.1042      -     -    0s
+     0     0 47699.1042    0   58          - 47699.1042      -     -    0s
+     0     0 47657.1976    0   79          - 47657.1976      -     -    0s
+     0     0 44776.4476    0   98          - 44776.4476      -     -    0s
+     0     0 44616.2661    0  103          - 44616.2661      -     -    0s
+     0     0 42713.8134    0  100          - 42713.8134      -     -    0s
+     0     0 42699.1094    0  101          - 42699.1094      -     -    0s
+     0     0 42699.1094    0  101          - 42699.1094      -     -    0s
+     0     2 42699.1094    0  101          - 42699.1094      -     -    0s
+H 2705   223                    -789.8176559 27973.3135  3642%  13.9    2s
+  3434   433 3420.05447   52   23 -789.81766 25520.0306  3331%  13.3    6s
+* 4537   824              81    -789.8017287 20798.0891  2733%  11.6    7s
+* 4538   824              81    -789.7674617 20798.0891  2733%  11.6    7s
+* 4540   824              80    -789.7138549 20798.0891  2734%  11.6    7s
+* 4717   902             121    2131.9306629 20798.0891   876%  11.3    7s
+
+Cutting planes:
+  MIR: 3
+  RLT: 2
+
+Explored 4764 nodes (54757 simplex iterations) in 7.13 seconds (4.26 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 2131.93 2131.93 -789.714 ... -789.818
+
+Optimization achieved user objective limit
+Best objective 2.131930662853e+03, best bound 1.408202479963e+04, gap 560.5292%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:12:55 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0xc0a0d1ae
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-01, 4e+04]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.05s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.970886e+04, 534 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 29708.8557    0   58          - 29708.8557      -     -    0s
+     0     0 29708.8557    0   58          - 29708.8557      -     -    0s
+     0     0 29682.8273    0   79          - 29682.8273      -     -    0s
+     0     0 27893.5747    0   98          - 27893.5747      -     -    0s
+     0     0 27794.0850    0  103          - 27794.0850      -     -    0s
+     0     0 26612.4593    0  100          - 26612.4593      -     -    0s
+     0     0 26526.3138    0  101          - 26526.3138      -     -    0s
+     0     0 26526.3138    0  101          - 26526.3138      -     -    0s
+     0     2 26526.3138    0  101          - 26526.3138      -     -    0s
+  2919   408 4080.25309  207   23          - 18677.9620      -  11.3    5s
+  4543   459 3051.05313   50   34          - 18677.9620      -  11.1   10s
+H 5150   634                      98.2490764 16789.3493      -  11.4   10s
+H 5169   634                     106.1549932 16789.3493      -  11.4   10s
+* 5630   713              91     106.3933054 15972.4021      -  11.1   10s
+* 6949   968              46     698.2508249 11289.7251  1517%  10.7   11s
+
+Cutting planes:
+  MIR: 3
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 7017 nodes (76018 simplex iterations) in 11.51 seconds (5.94 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 5: 698.251 698.251 106.393 ... 98.2491
+
+Optimization achieved user objective limit
+Best objective 6.982508249369e+02, best bound 1.128972511426e+04, gap 1516.8581%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:13:23 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x41d0ecd9
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-01, 4e+04]
+  QObjective range [2e-02, 2e-02]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.02s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 2.753298e+04, 530 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 27532.9796    0   60          - 27532.9796      -     -    0s
+     0     0 27532.9796    0   60          - 27532.9796      -     -    0s
+     0     0 27508.9223    0   78          - 27508.9223      -     -    0s
+     0     0 25728.3038    0   91          - 25728.3038      -     -    0s
+     0     0 25728.3038    0   94          - 25728.3038      -     -    0s
+     0     0 24666.7849    0  100          - 24666.7849      -     -    0s
+     0     0 24572.0671    0   98          - 24572.0671      -     -    0s
+     0     2 24572.0671    0   98          - 24572.0671      -     -    0s
+  2979   424 -1078.8733  201    0          - 14886.9207      -  12.2    5s
+  4603   819  558.65345   77   22          - 13330.5132      -  11.9   10s
+* 4929   978             100    -1745.577062 12914.6302   840%  11.4   10s
+* 6822  1071             100     247.0509230 3187.68276  1190%  10.7   10s
+* 8028  1159             138     518.3371478 2472.94881   377%  10.2   11s
+
+Cutting planes:
+  MIR: 3
+  RLT: 2
+
+Explored 8065 nodes (83691 simplex iterations) in 11.61 seconds (6.17 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 518.337 247.051 -1745.58 
+
+Optimization achieved user objective limit
+Best objective 5.183371478228e+02, best bound 2.472948814237e+03, gap 377.0927%
+
+Gurobi 13.0.1 (win64) logging started Fri Dec  4 15:13:42 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 3.4772947894600321e+02
+Set parameter BestBdStop to value 3.4772947894600321e+02
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10870H CPU @ 2.20GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+BestObjStop  3.4772947894600321e+02
+BestBdStop  3.4772947894600321e+02
+NonConvex  2
+
+Optimize a model with 4820 rows, 7481 columns and 16812 nonzeros (Max)
+Model fingerprint: 0x4220ec16
+Model has 9 linear objective coefficients
+Model has 8 quadratic objective terms
+Model has 28 quadratic constraints
+Model has 2624 SOS constraints
+Variable types: 7481 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [7e-02, 4e+04]
+  QObjective range [8e-03, 8e-03]
+  Bounds range     [1e-03, 2e+03]
+  RHS range        [5e-01, 2e+03]
+
+Presolve removed 3232 rows and 4937 columns
+Presolve time: 0.04s
+Presolved: 1717 rows, 2554 columns, 6925 nonzeros
+Presolved model has 920 SOS constraint(s)
+Presolved model has 36 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2554 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.059034e+04, 538 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 10590.3368    0   62          - 10590.3368      -     -    0s
+     0     0 10590.3368    0   69          - 10590.3368      -     -    0s
+     0     0 10590.3368    0   69          - 10590.3368      -     -    0s
+     0     0 10590.3368    0   69          - 10590.3368      -     -    0s
