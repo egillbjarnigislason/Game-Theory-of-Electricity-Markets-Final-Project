@@ -1,0 +1,121 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec  4 15:35:36 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 6.8710338822239953e+02
+Set parameter BestBdStop to value 6.8710338822239953e+02
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  6.8710338822239953e+02
+BestBdStop  6.8710338822239953e+02
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 26607 rows, 41736 columns and 96604 nonzeros (Max)
+Model fingerprint: 0xd382eac9
+Model has 10 linear objective coefficients
+Model has 108 quadratic constraints
+Model has 15002 SOS constraints
+Variable types: 41736 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+04]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [6e+00, 9e+04]
+  Bounds range     [1e-03, 7e+03]
+  RHS range        [5e-01, 3e+03]
+Presolve removed 13484 rows and 20507 columns
+Presolve time: 0.19s
+Presolved: 13555 rows, 21230 columns, 54169 nonzeros
+Presolved model has 7980 SOS constraint(s)
+Presolved model has 108 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 21122 continuous, 108 integer (108 binary)
+
+Root relaxation: objective 7.568154e+02, 4947 iterations, 0.26 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  756.81540    0  804          -  756.81540      -     -    0s
+     0     0  756.81540    0  854          -  756.81540      -     -    0s
+     0     0  756.81540    0  843          -  756.81540      -     -    0s
+     0     0  756.81540    0  808          -  756.81540      -     -    1s
+     0     0  756.81540    0  808          -  756.81540      -     -    1s
+     0     0  756.81540    0  805          -  756.81540      -     -    2s
+     0     0  756.81540    0  792          -  756.81540      -     -    2s
+     0     0  756.81540    0  811          -  756.81540      -     -    3s
+     0     2  756.81540    0  812          -  756.81540      -     -    5s
+   208     2 infeasible  105               -  756.81540      -   6.3   10s
+   387     2 infeasible  194               -  756.81540      -   7.2   15s
+   581     2 infeasible  291               -  756.81540      -   7.8   20s
+   769     2 infeasible  385               -  756.81540      -   7.5   25s
+   959     1 infeasible  480               -  756.81540      -   7.6   30s
+  1155     3 infeasible  578               -  756.81540      -   7.7   35s
+  1336     2  756.81540  668  765          -  756.81540      -   7.7   40s
+  1512     1  756.81540  756  758          -  756.81540      -   7.9   45s
+  1657     2 infeasible  829               -  756.81540      -   8.4   50s
+  1843     1  756.81540  922  756          -  756.81540      -   9.2   55s
+  2141    21 -4477.6437  967  878          -  756.81540      -  10.8   60s
+  2584    22 -4477.6437 1018  870          -  756.81540      -  15.0   65s
+  3041    23 infeasible 1065               -  756.81540      -  19.8   70s
+  3519    25 infeasible 1124               -  756.81540      -  21.4   75s
+  3955    27 -4477.6437 1166  787          -  756.81540      -  21.7   80s
+  4786    24 infeasible 1271               -  756.81540      -  21.8   86s
+  5160    27 -4477.6437 1313  777          -  756.81539      -  21.9   90s
+  5914    25 infeasible 1407               -  756.81539      -  22.1   96s
+  6430    22 infeasible 1471               -  756.81539      -  23.8  101s
+  7071    25 -4477.6437 1562  751          -  756.81539      -  24.9  106s
+  7705    25 infeasible 1648               -  756.81539      -  24.8  112s
+  8074    27 -4477.6437 1699  743          -  756.81539      -  24.7  115s
+  8816    31 infeasible 1793               -  756.81539      -  24.7  121s
+  9664    35  756.81539 1916  694          -  756.81539      -  24.6  128s
+ 10066    36  756.81539 1970  677          -  756.81539      -  25.0  131s
+ 10757    41  756.81539 2072  649          -  756.81539      -  26.0  138s
+ 11132    47  756.81539 2121  657          -  756.81539      -  26.5  141s
+ 11550    46  756.81539 2152  655          -  756.81539      -  26.7  145s
+ 12264    48  756.81539 2233  629          -  756.81539      -  27.8  151s
+ 12505    50  756.81539 2250  603          -  756.81539      -  30.1  155s
+ 13150    50  756.81539 2341  676          -  756.81539      -  32.0  161s
+ 13473    51  756.81539 2403  658          -  756.81539      -  32.4  165s
+ 14203    49  756.81539 2500  641          -  756.81539      -  32.6  172s
+ 14538    51  756.81539 2553  636          -  756.81539      -  32.7  175s
+ 15199    57 infeasible 2626               -  756.81539      -  33.3  182s
+ 15213    58  756.81539    0    0          -  756.81539      -  33.3  186s
+ 15219    63  756.81539   15  889          -  756.81539      -  33.7  190s
+ 15324    27  756.81539   69  873          -  756.81539      -  34.1  195s
+ 15407     2 infeasible  112               -  756.81539      -  34.0  200s
+ 15493     6 infeasible  145               -  756.81539      -  33.8  205s
+ 15621     4 infeasible  177               -  756.81539      -  33.7  210s
+ 15710     5 infeasible  204               -  756.81539      -  33.5  215s
+ 15821     4 infeasible  237               -  756.81539      -  33.4  220s
+ 15937     5 infeasible  273               -  756.81539      -  33.3  225s
+ 16093     6 infeasible  304               -  756.81539      -  33.1  230s
+ 16225    10 -3269.7311  327  826          -  756.81539      -  33.0  235s
+ 16447    11 infeasible  357               -  756.81539      -  32.9  240s
+ 16637    10 infeasible  383               -  756.81539      -  32.8  245s
+ 16843     8 -3269.7311  411  818          -  756.81539      -  32.7  250s
+ 17081     8 infeasible  441               -  756.81539      -  32.6  255s
+ 17294    12 -3269.7311  469  801          -  756.81539      -  32.7  260s
+ 17483     9 -3269.7311  489  814          -  756.81539      -  32.8  266s
+ 17642    12 infeasible  507               -  756.81539      -  32.9  270s
+ 17801    16 -3269.7311  527  832          -  756.81539      -  33.0  275s
+ 17935    21 -3269.7311  545  810          -  756.81539      -  33.0  280s
+
+Cutting planes:
+  Cover: 1
+
+Explored 18028 nodes (604423 simplex iterations) in 280.60 seconds (214.45 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 0
+
+Optimization achieved user objective limit
+Best objective -, best bound -3.269731070519e+03, gap -

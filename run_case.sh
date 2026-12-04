@@ -6,7 +6,7 @@
 #BSUB -J poa_case
 #BSUB -q hpc
 #BSUB -n 4
-#BSUB -R "span[hosts=1]"
+#BSUB -R "select[model==XeonE5_2 && ncpus==20] span[hosts=1]"
 #BSUB -R "rusage[mem=4GB]"
 #BSUB -M 5GB
 #BSUB -W 04:00
@@ -34,7 +34,7 @@ source .venv/bin/activate
 
 # Every job gets its own working directory so Gurobi temp/log files never collide,
 # and Gurobi is told to use exactly the cores LSF gave us (default would grab all cores on the node).
-RUN_DIR="runs/${LSB_JOBID}_$(basename "$CASE" .m)"
+RUN_DIR="runs/${LSB_JOBID}_$(date +%F)_$(basename "$CASE" .m)"
 mkdir -p "$RUN_DIR"
 export NTHREADS="${LSB_DJOB_NUMPROC:-4}"
 cat > "$RUN_DIR/gurobi.env" <<ENV

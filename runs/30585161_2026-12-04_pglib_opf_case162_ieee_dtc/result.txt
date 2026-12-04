@@ -1,0 +1,16 @@
+Case loaded:  pglib_opf_case162_ieee_dtc
+C(a_star):  101268.29404374622
+epsilon:  1012.6829404374622
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  207.8571207523346  seconds
+Optimal omega:  9.999951776410654 Optimal p:  1.166624682124917
+Separation oracle finished in  1.6963441371917725  seconds
+Val:  None Objective upper bound:  959.4975052931986
+POA bound from iteration:  1.176099488769519
+Current best POA bound:  1.176099488769519
+poa_bound (using epsilon):  1.176624682124917
+poa_bound (using oracle upper bound):  1.176099488769519
+Iterations:  1
+Main algorithm finished in  209.56349897384644  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).

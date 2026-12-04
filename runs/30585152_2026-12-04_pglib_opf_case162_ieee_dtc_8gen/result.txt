@@ -1,0 +1,7 @@
+Case loaded:  pglib_opf_case162_ieee_dtc_8gen
+C(a_star):  62455.20848220353
+epsilon:  624.5520848220353
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  105.28531312942505  seconds
+Optimal omega:  9.999951776410654 Optimal p:  1.266595653953414

@@ -1,0 +1,55 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec  4 15:37:48 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 1.0126829404374622e+03
+Set parameter BestBdStop to value 1.0126829404374622e+03
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) Gold 6226R CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 32 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  1.0126829404374622e+03
+BestBdStop  1.0126829404374622e+03
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 26688 rows, 41937 columns and 96808 nonzeros (Max)
+Model fingerprint: 0x83e4846e
+Model has 13 linear objective coefficients
+Model has 144 quadratic constraints
+Model has 15080 SOS constraints
+Variable types: 41937 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+04]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [6e+00, 1e+05]
+  Bounds range     [1e-03, 1e+04]
+  RHS range        [5e-01, 3e+03]
+Presolve removed 13831 rows and 20999 columns
+Presolve time: 0.21s
+Presolved: 13433 rows, 20939 columns, 54451 nonzeros
+Presolved model has 7913 SOS constraint(s)
+Presolved model has 144 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 20827 continuous, 112 integer (112 binary)
+
+Root relaxation: objective 9.594975e+02, 4857 iterations, 0.29 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  959.49751    0  725          -  959.49751      -     -    0s
+
+Explored 1 nodes (4857 simplex iterations) in 0.59 seconds (0.34 work units)
+Thread count was 4 (of 32 available processors)
+
+Solution count 0
+
+Optimization achieved user objective limit
+Best objective -, best bound 9.594975052932e+02, gap -
