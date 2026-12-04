@@ -6,7 +6,7 @@
 #BSUB -J poa_case
 #BSUB -q hpc
 #BSUB -n 4
-#BSUB -R "select[model==XeonE5_2 && ncpus==20] span[hosts=1]"
+#BSUB -R "select[model==XeonE5_2660v3 && ncpus==20] span[hosts=1]"
 #BSUB -R "rusage[mem=4GB]"
 #BSUB -M 5GB
 #BSUB -W 04:00
