@@ -1,0 +1,132 @@
+pglib_opf_case300_ieee_16gen: 16 players, 491 distinct joint bids to clear, reference bus for 'ref' = 7049
+  [ref] solve 4 (H[0] gen 10 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/ref_fail1.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 7 (H[0] gen 28 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/ref_fail2.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> optimal
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [plain] solve 8 (H[0] gen 30 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/plain_fail1.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'ref' model -> other
+  [ref] solve 8 (H[0] gen 30 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/ref_fail3.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> other
+  [ref] solve 11 (H[0] gen 46 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/ref_fail4.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> optimal
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 12 (H[0] gen 47 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/ref_fail5.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 13 (H[0] gen 48 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [plain] solve 16 (H[0] gen 58 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/plain_fail2.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> optimal
+      {'Method': 1} -> optimal
+      same bid on the 'ref' model -> other
+  [ref] solve 16 (H[0] gen 58 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 76 (H[4] gen 30 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 100 (H[5] gen 55 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  ... 100/491 done, 14 s, failures plain 2, ref 9
+  [ref] solve 173 (H[0] gen 10 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 181 (H[0] gen 47 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 182 (H[0] gen 48 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 183 (H[0] gen 49 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 184 (H[0] gen 55 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [plain] solve 187 (H[0] gen 62 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/plain_fail3.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'ref' model -> optimal
+  [ref] solve 189 (H[1] gen 10 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  ... 200/491 done, 26 s, failures plain 3, ref 15
+  [plain] solve 231 (H[3] gen 49 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_16gen/plain_fail4.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'ref' model -> optimal
+  [ref] solve 241 (H[4] gen 30 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 252 (H[5] gen 5 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 257 (H[5] gen 30 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 264 (H[5] gen 55 at omega_1=3.8203): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  ... 300/491 done, 37 s, failures plain 4, ref 19
+  [ref] solve 333 (H[0] gen 10 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 335 (H[0] gen 27 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 336 (H[0] gen 28 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 337 (H[0] gen 30 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 340 (H[0] gen 46 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 341 (H[0] gen 47 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 343 (H[0] gen 49 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 345 (H[0] gen 58 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 347 (H[0] gen 62 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  ... 400/491 done, 48 s, failures plain 4, ref 28
+  [ref] solve 401 (H[4] gen 30 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 427 (H[5] gen 62 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  [ref] solve 477 (H[9] gen 10 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+
+SUMMARY pglib_opf_case300_ieee_16gen: 491 clearings in 59 s
+  plain: 4 non-optimal (first: H[0] gen 30 at w=1)
+    ref: 31 non-optimal (first: H[0] gen 10 at w=1)
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 30638244: <diag_300_16> in cluster <dcc> Done
+
+Job <diag_300_16> was submitted from host <hpclogin1> by user <s252929> in cluster <dcc> at Mon Dec  7 21:07:45 2026
+Job was executed on host(s) <4*n-62-29-31>, in queue <hpc>, as user <s252929> in cluster <dcc> at Mon Dec  7 23:47:51 2026
+</zhome/52/3/223146> was used as the home directory.
+</zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project> was used as the working directory.
+Started at Mon Dec  7 23:47:51 2026
+Terminated at Mon Dec  7 23:48:53 2026
+Results reported at Mon Dec  7 23:48:53 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+module load python3/3.11.13; module load gurobipy/gurobi-13.0.0-python-3.11.13; source .venv/bin/activate; python -u diag_clearing.py 'ieee data/modified cases/case300_modified/pglib_opf_case300_ieee_16gen.m'
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   59.00 sec.
+    Max Memory :                                 52 MB
+    Average Memory :                             51.67 MB
+    Total Requested Memory :                     16384.00 MB
+    Delta Memory :                               16332.00 MB
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                5
+    Run time :                                   62 sec.
+    Turnaround time :                            9668 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <job_out/diag_30638244.err> for stderr output of this job.
+

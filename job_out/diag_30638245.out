@@ -1,0 +1,85 @@
+pglib_opf_case300_ieee_20gen: 20 players, 611 distinct joint bids to clear, reference bus for 'ref' = 7049
+  [ref] solve 51 (H[2] gen 30 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_20gen/ref_fail1.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 67 (H[3] gen 10 at w=1): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_20gen/ref_fail2.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  ... 100/611 done, 12 s, failures plain 0, ref 2
+  ... 200/611 done, 23 s, failures plain 0, ref 2
+  ... 300/611 done, 33 s, failures plain 0, ref 2
+  ... 400/611 done, 44 s, failures plain 0, ref 2
+  [ref] solve 458 (H[2] gen 30 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_20gen/ref_fail3.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> optimal
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 473 (H[3] gen 10 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_20gen/ref_fail4.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> other
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  ... 500/611 done, 56 s, failures plain 0, ref 4
+  [ref] solve 587 (H[8] gen 55 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+      log: diag_out/pglib_opf_case300_ieee_20gen/ref_fail5.log
+      {'NumericFocus': 3} -> optimal
+      {'BarHomogeneous': 1} -> optimal
+      {'Method': 1} -> optimal
+      same bid on the 'plain' model -> optimal
+  [ref] solve 588 (H[8] gen 58 at omega_2=6.1807): 'other' Unable to satisfy optimality tolerances; a sub-optimal solution is available.
+  ... 600/611 done, 67 s, failures plain 0, ref 6
+
+SUMMARY pglib_opf_case300_ieee_20gen: 611 clearings in 69 s
+  plain: 0 non-optimal
+    ref: 6 non-optimal (first: H[2] gen 30 at w=1)
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 30638245: <diag_300_20> in cluster <dcc> Done
+
+Job <diag_300_20> was submitted from host <hpclogin1> by user <s252929> in cluster <dcc> at Mon Dec  7 21:07:45 2026
+Job was executed on host(s) <4*n-62-29-20>, in queue <hpc>, as user <s252929> in cluster <dcc> at Mon Dec  7 23:47:51 2026
+</zhome/52/3/223146> was used as the home directory.
+</zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project> was used as the working directory.
+Started at Mon Dec  7 23:47:51 2026
+Terminated at Mon Dec  7 23:49:08 2026
+Results reported at Mon Dec  7 23:49:08 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+module load python3/3.11.13; module load gurobipy/gurobi-13.0.0-python-3.11.13; source .venv/bin/activate; python -u diag_clearing.py 'ieee data/modified cases/case300_modified/pglib_opf_case300_ieee_20gen.m'
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   67.92 sec.
+    Max Memory :                                 54 MB
+    Average Memory :                             53.33 MB
+    Total Requested Memory :                     16384.00 MB
+    Delta Memory :                               16330.00 MB
+    Max Swap :                                   -
+    Max Processes :                              3
+    Max Threads :                                6
+    Run time :                                   77 sec.
+    Turnaround time :                            9683 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <job_out/diag_30638245.err> for stderr output of this job.
+
