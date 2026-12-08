@@ -47,7 +47,19 @@ date
 # Run from RUN_DIR (gurobi.env is read from cwd); main.py and the case file are referenced by absolute path.
 REPO="$(pwd)"
 cd "$RUN_DIR"
-python -u "$REPO/main.py" "$REPO/$CASE" "$SOFT_LIMIT" $EXTRA_ARGS > result.txt 2>&1
+
+# Header of result.txt: where the job ran, plus Gurobi's own hardware/parameter banner (from a trivial solve, Threads from gurobi.env)
+{
+    echo "Job $LSB_JOBID on $(hostname), cores=$NTHREADS, case='$CASE', soft limit=${SOFT_LIMIT}s, started $(date)"
+    python - <<'PY' 2>&1 | sed -n '/^Gurobi Optimizer version/,/^Optimize a model/p' | sed '$d'
+import gurobipy as gp
+m = gp.Model(); x = m.addVar(); m.setObjective(x); m.optimize()
+PY
+    echo "------------------------------------------------------------"
+} > result.txt
+cat result.txt                   # also in the LSF .out file
+
+python -u "$REPO/main.py" "$REPO/$CASE" "$SOFT_LIMIT" $EXTRA_ARGS >> result.txt 2>&1
 STATUS=$?
 echo "main.py exited with status $STATUS"
 date

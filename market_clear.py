@@ -11,25 +11,24 @@ ATTEMPTS = [
 
 
 def runModel(model, addprint = False):
-    status = None
-    for k, options in enumerate(ATTEMPTS):
+    status, tried = None, []
+    for options in ATTEMPTS:
         solver = pyo.SolverFactory("gurobi")
         if not solver.available():
             raise RuntimeError("Gurobi solver is not available in your environment.")
         for name, value in options.items():
             solver.options[name] = value
-        try:
-            results = solver.solve(model, tee=addprint)
-        except ValueError as error:           # pyomo refuses to load a result whose solver status is 'aborted'
-            status = 'aborted'
-            print(f"market clearing: attempt {k + 1} ({options or 'default'}) aborted: {error}")
-            continue
+        # load_solutions=False: a sub-optimal result is not loaded (and pyomo prints no warning); only an optimal one is
+        results = solver.solve(model, tee=addprint, load_solutions=False)
         status = results.Solver()['Termination condition'].value
+        label = ", ".join(f"{k}={v}" for k, v in options.items()) or "default"
+        tried.append(f"{label} -> {status}")
         if status == 'optimal':
-            if k > 0:
-                print(f"market clearing: solved on attempt {k + 1} with {options}")
+            model.solutions.load_from(results)
+            if len(tried) > 1:
+                print("[market clearing retried: " + "; ".join(tried) + "]")
             return model
-        print(f"market clearing: attempt {k + 1} ({options or 'default'}) ended with '{status}'")
+    print("[market clearing failed: " + "; ".join(tried) + "]")
     assert status == 'optimal', f'error occurred, status: {status}.  Check model!'
     return model
 
