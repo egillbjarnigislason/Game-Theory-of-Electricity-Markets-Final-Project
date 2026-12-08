@@ -1,12 +1,35 @@
 import pyomo.environ as pyo
 
 
+# The first (empty) attempt is the plain solve, so clearings that already work are unchanged.
+# The others only run when Gurobi stops at "sub-optimal" (barrier precision trouble on case300).
+ATTEMPTS = [
+    {},
+    {"Method": 1},          # dual simplex: solved all 20 failing clearings in the diagnostic
+    {"NumericFocus": 3},    # also solved all 20
+]
+
+
 def runModel(model, addprint = False):
-    solver = pyo.SolverFactory("gurobi")
-    if not solver.available():
-        raise RuntimeError("Gurobi solver is not available in your environment.")
-    results = solver.solve(model, tee=addprint)
-    status = results.Solver()['Termination condition'].value
+    status = None
+    for k, options in enumerate(ATTEMPTS):
+        solver = pyo.SolverFactory("gurobi")
+        if not solver.available():
+            raise RuntimeError("Gurobi solver is not available in your environment.")
+        for name, value in options.items():
+            solver.options[name] = value
+        try:
+            results = solver.solve(model, tee=addprint)
+        except ValueError as error:           # pyomo refuses to load a result whose solver status is 'aborted'
+            status = 'aborted'
+            print(f"market clearing: attempt {k + 1} ({options or 'default'}) aborted: {error}")
+            continue
+        status = results.Solver()['Termination condition'].value
+        if status == 'optimal':
+            if k > 0:
+                print(f"market clearing: solved on attempt {k + 1} with {options}")
+            return model
+        print(f"market clearing: attempt {k + 1} ({options or 'default'}) ended with '{status}'")
     assert status == 'optimal', f'error occurred, status: {status}.  Check model!'
     return model
 
