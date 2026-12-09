@@ -10,7 +10,15 @@ import math
 
 import pyomo.environ as pyo
 
-from read_ieee_case import read_case, Case, Bus, Gen, GenCost, Branch
+from read_ieee_case import (
+    read_case,
+    read_pandapower_case,
+    Case,
+    Bus,
+    Gen,
+    GenCost,
+    Branch,
+)
 from market_constraints import build_constraints
 import market_clear as mc
 import finite_LP as flp
@@ -241,6 +249,151 @@ if has_incumbent:
     bound_covers_incumbent = objective_upper_bound >= val - 1e-2 * max(1, abs(val))
     results.append(bound_covers_incumbent)
     print(f"  {'PASS' if bound_covers_incumbent else 'FAIL'}  the objective upper bound covers the incumbent")
+
+print("\n14) read_ieee_case.py: convert a pandapower network")
+try:
+    import pandapower as pp
+except ImportError:
+    print("  SKIP  pandapower is not installed")
+else:
+    import numpy as np
+    import tempfile
+    from pathlib import Path
+
+    from pandapower.converter.pypower.from_ppc import from_ppc
+
+    pp_net = pp.create_empty_network(sn_mva=100.0)
+    pp_bus = pp.create_bus(pp_net, vn_kv=110.0)
+    pp.create_ext_grid(pp_net, pp_bus)
+    pp.create_load(pp_net, pp_bus, p_mw=10.0, q_mvar=2.0)
+    pp_gen = pp.create_gen(
+        pp_net, pp_bus, p_mw=5.0, vm_pu=1.0, min_p_mw=0.0, max_p_mw=20.0
+    )
+    pp.create_poly_cost(pp_net, pp_gen, "gen", cp1_eur_per_mw=5.0)
+    converted = read_pandapower_case(pp_net)
+    check("base MVA and bus demand", converted.baseMVA, 100.0)
+    check("pandapower load maps to bus demand", converted.bus[0].Pd, 10.0)
+    named_net_case = read_case("case14")
+    check("missing case filename loads the named pandapower test case",
+          len(named_net_case.bus), 14)
+    generator_costs_ok = (
+        len(converted.gen) == 2
+        and len(converted.gencost) == 2
+        and converted.gencost[0].params == [0.0, 0.0, 0.0]
+        and converted.gencost[1].params == [0.0, 5.0, 0.0]
+    )
+    results.append(generator_costs_ok)
+    print(f"  {'PASS' if generator_costs_ok else 'FAIL'}  generator costs align and missing costs are zero")
+    pp_net.poly_cost = pp_net.poly_cost.iloc[0:0]
+    pp_net.pwl_cost = pp_net.pwl_cost.iloc[0:0]
+    no_costs = read_pandapower_case(pp_net)
+    all_costs_zero = all(
+        cost.params == [0.0, 0.0, 0.0] for cost in no_costs.gencost
+    )
+    results.append(all_costs_zero)
+    print(f"  {'PASS' if all_costs_zero else 'FAIL'}  pandapower's default cost is replaced with zero")
+
+    mpc_text = """function mpc = roundtrip_case
+mpc.version = '2';
+mpc.baseMVA = 100.0;
+mpc.bus = [
+1 3 0 0 0 0 1 1 0 110 1 1 1;
+2 1 10 0 0 0 1 1 0 110 1 1.06 0.94;
+];
+mpc.gen = [
+1 0 0 10 -10 1 1 1 100 0;
+];
+mpc.gencost = [
+2 0 0 3 0.1 5 0;
+];
+mpc.branch = [
+1 2 0 0.1 0 50 0 0 0 0 1 -360 360;
+];
+"""
+    with tempfile.TemporaryDirectory() as temp_dir:
+        mpc_path = Path(temp_dir) / "roundtrip_case.m"
+        mpc_path.write_text(mpc_text, encoding="utf-8")
+        source_case = read_case(str(mpc_path))
+        ppc_from_source = {
+            "version": source_case.version,
+            "baseMVA": source_case.baseMVA,
+            "bus": np.array([
+                [b.bus_i - 1, b.type, b.Pd, b.Qd, b.Gs, b.Bs, b.area,
+                 b.Vm, b.Va, b.baseKV, b.zone, b.Vmax, b.Vmin]
+                for b in source_case.bus
+            ]),
+            "gen": np.array([
+                [g.bus - 1, g.Pg, g.Qg, g.Qmax, g.Qmin, g.Vg, g.mBase,
+                 g.status, g.Pmax, g.Pmin]
+                for g in source_case.gen
+            ]),
+            "branch": np.array([
+                [b.fbus - 1, b.tbus - 1, b.r, b.x, b.b, b.rateA,
+                 b.rateB, b.rateC, b.ratio, b.angle, b.status, b.angmin,
+                 b.angmax]
+                for b in source_case.branch
+            ]),
+            "gencost": np.array([
+                [c.model, c.startup, c.shutdown, c.n, *c.params]
+                for c in source_case.gencost
+            ]),
+        }
+        roundtrip_net = from_ppc(ppc_from_source, f_hz=60)
+        roundtrip_net.name = source_case.name
+        roundtrip = read_pandapower_case(roundtrip_net)
+
+    def same_record(left, right):
+        for field in left.__dataclass_fields__:
+            left_value, right_value = getattr(left, field), getattr(right, field)
+            if isinstance(left_value, list):
+                if len(left_value) != len(right_value) or not all(
+                    math.isclose(a, b, rel_tol=1e-9, abs_tol=1e-8)
+                    for a, b in zip(left_value, right_value)
+                ):
+                    return False
+            elif isinstance(left_value, (int, str)):
+                if left_value != right_value:
+                    return False
+            elif not math.isclose(
+                left_value, right_value, rel_tol=1e-9, abs_tol=1e-8
+            ):
+                return False
+        return True
+
+    roundtrip_buses = {bus.bus_i: bus for bus in roundtrip.bus}
+    roundtrip_branches = {
+        (branch.fbus, branch.tbus): branch for branch in roundtrip.branch
+    }
+    ieee_roundtrip_matches = (
+        roundtrip.name == source_case.name
+        and roundtrip.version == source_case.version
+        and math.isclose(roundtrip.baseMVA, source_case.baseMVA)
+        and roundtrip.areas == source_case.areas
+        and len(roundtrip.bus) == len(source_case.bus)
+        and len(roundtrip.gen) == len(source_case.gen)
+        and len(roundtrip.branch) == len(source_case.branch)
+        and len(roundtrip.gencost) == len(source_case.gencost)
+        and all(
+            bus.bus_i in roundtrip_buses
+            and same_record(bus, roundtrip_buses[bus.bus_i])
+            for bus in source_case.bus
+        )
+        and all(
+            (branch.fbus, branch.tbus) in roundtrip_branches
+            and same_record(branch, roundtrip_branches[(branch.fbus, branch.tbus)])
+            for branch in source_case.branch
+        )
+        and all(
+            same_record(source, converted)
+            for source, converted in zip(source_case.gen, roundtrip.gen)
+        )
+        and all(
+            same_record(source, converted)
+            for source, converted in zip(source_case.gencost, roundtrip.gencost)
+        )
+    )
+    results.append(ieee_roundtrip_matches)
+    print(f"  {'PASS' if ieee_roundtrip_matches else 'FAIL'}  both readers produce the same Case")
 
 
 print(f"\n{sum(results)} of {len(results)} checks passed")
