@@ -10,11 +10,11 @@ Then every written file is re-read and checked, and (if scipy is installed) test
 import os, re, sys, math, dataclasses
 
 # ---- settings -------------------------------------------------------------
-ORIGINAL_FILE = "ieee data/pglib_opf_case300_ieee.m"
-OUT_DIR = "ieee data/modified cases/case300_modified"
+ORIGINAL_FILE = "ieee data/pglib_opf_case118_ieee.m"
+OUT_DIR = "ieee data/modified cases/case118_modified"
 OUT_NAME = "pglib_opf_case300_ieee_{k}gen.m"       # {k} = number of players
-MIN_PLAYERS = 13
-MAX_PLAYERS = 56
+MIN_PLAYERS = 11
+MAX_PLAYERS = 18
 # order in which generators are added: "pmax_desc" = largest first (ties: file order), "file" = order of the generator table
 ORDER = "pmax_desc"
 THIN_MARGIN = 0.05            # warn if the scale is within 5% of the largest feasible scale
