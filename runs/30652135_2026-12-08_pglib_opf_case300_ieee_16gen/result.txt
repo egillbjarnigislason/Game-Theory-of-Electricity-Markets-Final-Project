@@ -1,0 +1,205 @@
+Case loaded:  pglib_opf_case300_ieee_16gen
+C(a_star):  245930.7434932631
+epsilon:  2459.3074349326307
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+Iteration:  1
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+Golden search converged after 24 iterations.
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+market clearing: attempt 1 (default) ended with 'other'
+market clearing: solved on attempt 2 with {'Method': 1}
+Golden search finished in  275.64783453941345  seconds
+Optimal omega:  9.999951780443066 Optimal p:  1.3987030752645206
+
+Interrupt request received

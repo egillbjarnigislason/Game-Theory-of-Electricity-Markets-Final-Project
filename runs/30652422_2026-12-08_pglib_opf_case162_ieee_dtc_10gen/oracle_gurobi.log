@@ -1,0 +1,55 @@
+
+Gurobi 13.0.0 (linux64) logging started Tue Dec  8 12:37:16 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 7.4864825461069893e+02
+Set parameter BestBdStop to value 7.4864825461069893e+02
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  7.4864825461069893e+02
+BestBdStop  7.4864825461069893e+02
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 26634 rows, 41803 columns and 96672 nonzeros (Max)
+Model fingerprint: 0x33040129
+Model has 11 linear objective coefficients
+Model has 120 quadratic constraints
+Model has 15028 SOS constraints
+Variable types: 41803 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 6e+04]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [6e+00, 1e+05]
+  Bounds range     [1e-03, 8e+03]
+  RHS range        [5e-01, 3e+03]
+Presolve removed 13549 rows and 20585 columns
+Presolve time: 0.23s
+Presolved: 13565 rows, 21219 columns, 54371 nonzeros
+Presolved model has 7993 SOS constraint(s)
+Presolved model has 120 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 21111 continuous, 108 integer (108 binary)
+
+Root relaxation: objective 6.181452e+02, 4898 iterations, 0.29 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  618.14523    0  683          -  618.14523      -     -    0s
+
+Explored 1 nodes (4898 simplex iterations) in 0.66 seconds (0.36 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 0
+
+Optimization achieved user objective limit
+Best objective -, best bound 6.181452332004e+02, gap -

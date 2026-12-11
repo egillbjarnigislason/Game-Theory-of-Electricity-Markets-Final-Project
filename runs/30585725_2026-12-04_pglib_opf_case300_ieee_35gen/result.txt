@@ -1,0 +1,7 @@
+Case loaded:  pglib_opf_case300_ieee_35gen
+C(a_star):  420884.9392501773
+epsilon:  4208.849392501773
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  557.9661757946014  seconds
+Optimal omega:  9.999951780443066 Optimal p:  1.4978142032819808

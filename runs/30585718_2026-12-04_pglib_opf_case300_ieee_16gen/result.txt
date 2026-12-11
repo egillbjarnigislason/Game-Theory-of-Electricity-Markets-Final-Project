@@ -1,0 +1,33 @@
+Case loaded:  pglib_opf_case300_ieee_16gen
+C(a_star):  245930.7434932631
+epsilon:  2459.3074349326307
+WARNING: Loading a SolverResults object with a warning status into
+model.name="unknown";
+    - termination condition: other
+    - message from solver: Unable to satisfy optimality tolerances; a sub-
+      optimal solution is available.
+Traceback (most recent call last):
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/main.py", line 104, in <module>
+    flpModel = flp.create_finite_LP(case, a_star, C, c, H_subset)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/finite_LP.py", line 33, in create_finite_LP
+    add_action_to_LP(model, a, C, c, a_true)
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/finite_LP.py", line 67, in add_action_to_LP
+    model.constraint_rules.add(make_constraint(model, a, pyo.value(model.w)))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/finite_LP.py", line 40, in make_constraint
+    gap = sum(model.c_func(replace_action(a, i, w, model.a_true[i]), i) - losses_a[i] for i in model.generators)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/finite_LP.py", line 40, in <genexpr>
+    gap = sum(model.c_func(replace_action(a, i, w, model.a_true[i]), i) - losses_a[i] for i in model.generators)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/main.py", line 75, in c
+    cleared_market = mc.clear_market(case, m, a)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/market_clear.py", line 20, in clear_market
+    m = runModel(m)
+        ^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/market_clear.py", line 10, in runModel
+    assert status == 'optimal', f'error occurred, status: {status}.  Check model!'
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: error occurred, status: other.  Check model!

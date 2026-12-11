@@ -1,0 +1,139 @@
+
+Gurobi 13.0.0 (linux64) logging started Tue Dec  8 11:40:21 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 2.4593074349326307e+03
+Set parameter BestBdStop to value 2.4593074349326307e+03
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  2.4593074349326307e+03
+BestBdStop  2.4593074349326307e+03
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 216876 rows, 335333 columns and 753668 nonzeros (Max)
+Model fingerprint: 0x496cd4bd
+Model has 17 linear objective coefficients
+Model has 1104 quadratic constraints
+Model has 117320 SOS constraints
+Variable types: 335333 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+05]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [1e+00, 3e+05]
+  Bounds range     [1e-03, 2e+04]
+  RHS range        [3e-01, 1e+04]
+Presolve removed 143644 rows and 215606 columns
+Presolve time: 2.00s
+Presolved: 77648 rows, 119728 columns, 318766 nonzeros
+Presolved model has 45359 SOS constraint(s)
+Presolved model has 1104 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 119726 continuous, 2 integer (2 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with primal simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.29 seconds (0.13 work units)
+
+Extra simplex iterations after uncrush: 1191
+
+Root relaxation: objective 4.108611e+04, 4935 iterations, 0.80 seconds (0.45 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 41086.1056    0 7789          - 41086.1056      -     -    3s
+     0     0 41086.1056    0 7933          - 41086.1056      -     -    4s
+     0     0 41086.1056    0 7939          - 41086.1056      -     -    5s
+     0     0 41086.1056    0 7946          - 41086.1056      -     -    6s
+     0     0 41086.1056    0 7951          - 41086.1056      -     -    7s
+     0     0 41086.1056    0 7959          - 41086.1056      -     -    8s
+     0     0 41086.1056    0 7963          - 41086.1056      -     -    9s
+     0     0 41086.1056    0 7967          - 41086.1056      -     -   10s
+     0     0 41086.1056    0 7972          - 41086.1056      -     -   11s
+     0     0 41086.1056    0 7976          - 41086.1056      -     -   12s
+     0     0 41086.1056    0 7982          - 41086.1056      -     -   12s
+     0     0 41086.1056    0 7982          - 41086.1056      -     -   15s
+     0     0 41086.1056    0 7989          - 41086.1056      -     -   16s
+     0     0 41086.1056    0 7996          - 41086.1056      -     -   18s
+     0     0 41086.1056    0 8010          - 41086.1056      -     -   19s
+     0     0 41086.1056    0 8015          - 41086.1056      -     -   20s
+     0     0 41086.1056    0 8021          - 41086.1056      -     -   21s
+     0     0 41086.1056    0 8028          - 41086.1056      -     -   21s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   23s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   23s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   24s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   24s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   25s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   25s
+     0     0 41086.1056    0 8034          - 41086.1056      -     -   26s
+     0     0 41086.1056    0 8857          - 41086.1056      -     -   36s
+     0     0 41086.1056    0 9017          - 41086.1056      -     -   37s
+     0     0 41086.1056    0 8959          - 41086.1056      -     -   37s
+     0     0 41086.1056    0 8957          - 41086.1056      -     -   38s
+     0     0 41086.1056    0 8956          - 41086.1056      -     -   38s
+     0     0 41086.1056    0 8959          - 41086.1056      -     -   39s
+     0     0 41086.1056    0 8961          - 41086.1056      -     -   39s
+     0     0 41086.1056    0 8964          - 41086.1056      -     -   40s
+     0     0 41086.1056    0 8973          - 41086.1056      -     -   40s
+     0     0 41086.1056    0 8970          - 41086.1056      -     -   41s
+     0     0 41086.1056    0 8971          - 41086.1056      -     -   41s
+     0     0 41086.1056    0 8631          - 41086.1056      -     -   45s
+     0     0 41086.1056    0 8630          - 41086.1056      -     -   45s
+     0     0 41086.1056    0 8631          - 41086.1056      -     -   46s
+     0     0 41086.1056    0 8633          - 41086.1056      -     -   47s
+     0     0 41086.1056    0 8633          - 41086.1056      -     -   48s
+     0     0 41086.1056    0 8632          - 41086.1056      -     -   48s
+     0     0 41086.1056    0 8633          - 41086.1056      -     -   49s
+     0     0 41086.1056    0 8634          - 41086.1056      -     -   49s
+     0     0 41086.1056    0 8638          - 41086.1056      -     -   51s
+     0     0 41086.1056    0 8630          - 41086.1056      -     -   52s
+     0     0 41086.1056    0 8630          - 41086.1056      -     -   52s
+     0     0 41086.1056    0 8625          - 41086.1056      -     -   53s
+     0     0 41086.1056    0 8622          - 41086.1056      -     -   54s
+     0     0 41086.1056    0 8619          - 41086.1056      -     -   56s
+     0     0 41086.1056    0 8619          - 41086.1056      -     -   56s
+     0     0 41086.1056    0 8614          - 41086.1056      -     -   57s
+     0     0 41086.1056    0 8614          - 41086.1056      -     -   57s
+     0     2 41086.1056    0 8614          - 41086.1056      -     -   64s
+     5     2 41086.1056    3 8683          - 41086.1056      -  60.2   65s
+    31     2 41086.1056   16 8707          - 41086.1056      -  52.2   70s
+    57     2 41086.1056   29 8698          - 41086.1056      -  33.9   75s
+    85     2 41086.1056   43 8696          - 41086.1056      -  26.1   80s
+   111     2 41086.1056   56 8697          - 41086.1056      -  22.9   85s
+   137     2 41086.1056   69 8710          - 41086.1056      -  19.4   90s
+   160     2 infeasible   81               - 41086.1056      -  17.4   95s
+   186     3 infeasible   94               - 41086.1056      -  16.4  100s
+   215     2 infeasible  108               - 41086.1056      -  14.5  105s
+   240     2 41086.1056  120 8709          - 41086.1056      -  13.2  110s
+   264     1 41086.1056  132 8715          - 41086.1056      -  13.1  115s
+   288     3 41086.1056  144 8726          - 41086.1056      -  13.0  120s
+   313     1 infeasible  157               - 41086.1056      -  12.7  125s
+   343     2 infeasible  172               - 41086.1056      -  12.3  130s
+   367     2 infeasible  184               - 41086.1056      -  12.3  135s
+   395     2 infeasible  198               - 41086.1056      -  12.2  140s
+   422     2 41086.1056  211 8774          - 41086.1056      -  12.8  145s
+   443     2 41086.1056  222 8769          - 41086.1056      -  12.6  150s
+   472     2 infeasible  237               - 41086.1056      -  13.1  156s
+   494     3 infeasible  248               - 41086.1056      -  12.7  160s
+   518     2 infeasible  260               - 41086.1056      -  12.4  165s
+   548     2 infeasible  275               - 41086.1056      -  11.9  171s
+   572     3 infeasible  286               - 41086.1056      -  11.6  176s
+   596     2 infeasible  298               - 41086.1056      -  11.3  180s
+   616     3 infeasible  309               - 41086.1056      -  11.0  186s
+   641     2 41086.1056  321 8780          - 41086.1056      -  10.7  191s
+   664     2 infeasible  332               - 41086.1056      -  10.4  196s
+   681     2 infeasible  341               - 41086.1056      -  10.2  200s

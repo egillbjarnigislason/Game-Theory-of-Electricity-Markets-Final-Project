@@ -1,0 +1,27 @@
+Job 30652421 on n-62-29-15, cores=4, case='ieee data/modified cases/pglib_opf_case162_ieee_dtc_9gen.m', soft limit=169200s, started Tue Dec  8 12:33:35 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  pglib_opf_case162_ieee_dtc_9gen
+C(a_star):  68710.33882223995
+epsilon:  687.1033882223995
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  123.03347373008728  seconds
+Optimal omega:  9.999951776410654 Optimal p:  1.2484553718887115
+Separation oracle finished in  290.8952558040619  seconds
+Val:  None Objective upper bound:  -3269.731070518741
+POA bound from iteration:  1.2008681946666948
+Current best POA bound:  1.2008681946666948
+poa_bound (using epsilon):  1.2584553718887115
+poa_bound (using oracle upper bound):  1.2008681946666948
+Iterations:  1
+Main algorithm finished in  413.94085359573364  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).
