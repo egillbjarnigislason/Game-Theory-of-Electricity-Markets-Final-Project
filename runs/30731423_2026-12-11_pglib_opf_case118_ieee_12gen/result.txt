@@ -1,0 +1,27 @@
+Job 30731423 on n-62-29-25, cores=4, case='ieee data/modified cases/case118_modified/pglib_opf_case118_ieee_12gen.m', soft limit=169200s, started Fri Dec 11 14:28:37 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  pglib_opf_case118_ieee_12gen
+[market clearing failed: default -> infeasibleOrUnbounded; Method=1 -> infeasibleOrUnbounded; NumericFocus=3 -> infeasibleOrUnbounded]
+Traceback (most recent call last):
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/main.py", line 97, in <module>
+    print("C(a_star): ", C(a_star))
+                         ^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/main.py", line 63, in C
+    cleared_market = mc.clear_market(case, m, a)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/market_clear.py", line 42, in clear_market
+    m = runModel(m)
+        ^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/market_clear.py", line 32, in runModel
+    assert status == 'optimal', f'error occurred, status: {status}.  Check model!'
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: error occurred, status: infeasibleOrUnbounded.  Check model!

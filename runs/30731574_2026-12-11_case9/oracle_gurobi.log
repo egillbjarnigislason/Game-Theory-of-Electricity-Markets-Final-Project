@@ -1,0 +1,540 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:14 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0x1ab6033e
+Model has 7 linear objective coefficients
+Model has 12 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [1e+03, 4e+05]
+  QObjective range [1e+04, 2e+05]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [6e+00, 3e+02]
+Presolve removed 216 rows and 345 columns
+Presolve time: 0.00s
+Presolved: 151 rows, 168 columns, 532 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 3 quadratic constraint(s)
+Presolved model has 18 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 156 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 2.560384e+10, 76 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2.5604e+10    0   27          - 2.5604e+10      -     -    0s
+     0     0 2.3898e+10    0   30          - 2.3898e+10      -     -    0s
+     0     0 2.3632e+10    0   32          - 2.3632e+10      -     -    0s
+     0     0 2.3632e+10    0   32          - 2.3632e+10      -     -    0s
+     0     0 2.1731e+10    0   24          - 2.1731e+10      -     -    0s
+     0     0 2.1262e+10    0   24          - 2.1262e+10      -     -    0s
+     0     0 2.1262e+10    0   24          - 2.1262e+10      -     -    0s
+     0     0 2.1262e+10    0   24          - 2.1262e+10      -     -    0s
+     0     0 1.9530e+10    0   24          - 1.9530e+10      -     -    0s
+     0     0 1.9530e+10    0   22          - 1.9530e+10      -     -    0s
+     0     0 1.9181e+10    0   22          - 1.9181e+10      -     -    0s
+     0     0 1.9180e+10    0   23          - 1.9180e+10      -     -    0s
+     0     0 1.8964e+10    0   19          - 1.8964e+10      -     -    0s
+     0     0 1.8917e+10    0   22          - 1.8917e+10      -     -    0s
+     0     0 1.8857e+10    0   23          - 1.8857e+10      -     -    0s
+     0     0 1.8856e+10    0   22          - 1.8856e+10      -     -    0s
+     0     0 1.8845e+10    0   23          - 1.8845e+10      -     -    0s
+     0     0 1.8845e+10    0   24          - 1.8845e+10      -     -    0s
+     0     0 1.8845e+10    0   24          - 1.8845e+10      -     -    0s
+     0     0 1.8840e+10    0   23          - 1.8840e+10      -     -    0s
+     0     0 1.8840e+10    0   23          - 1.8840e+10      -     -    0s
+     0     0 1.8835e+10    0   23          - 1.8835e+10      -     -    0s
+     0     0 1.8835e+10    0   22          - 1.8835e+10      -     -    0s
+     0     0 1.7112e+10    0   17          - 1.7112e+10      -     -    0s
+     0     2 1.7112e+10    0   17          - 1.7112e+10      -     -    0s
+H    4     6                    4.612242e+08 1.6743e+10  3530%  26.8    0s
+
+Cutting planes:
+  Implied bound: 2
+  MIR: 3
+  RLT: 7
+  PSD: 2
+
+Explored 7 nodes (729 simplex iterations) in 0.18 seconds (0.05 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 1: 4.61224e+08 
+
+Optimization achieved user objective limit
+Best objective 4.612241932474e+08, best bound 1.647768149875e+10, gap 3472.5970%
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:19 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0x86a13d86
+Model has 7 linear objective coefficients
+Model has 12 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [4e-01, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [4e-01, 5e+03]
+  QObjective range [6e-02, 7e-01]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [2e+00, 3e+02]
+Presolve removed 216 rows and 345 columns
+Presolve time: 0.00s
+Presolved: 154 rows, 168 columns, 538 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 21 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 156 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 1.122453e+05, 92 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 112245.299    0   33          - 112245.299      -     -    0s
+     0     0 106180.594    0   33          - 106180.594      -     -    0s
+     0     0 104281.665    0   31          - 104281.665      -     -    0s
+     0     0 104281.665    0   31          - 104281.665      -     -    0s
+     0     0 94267.7043    0   27          - 94267.7043      -     -    0s
+     0     0 94260.5598    0   27          - 94260.5598      -     -    0s
+     0     0 94204.0805    0   23          - 94204.0805      -     -    0s
+     0     0 94204.0805    0   24          - 94204.0805      -     -    0s
+     0     0 94203.6220    0   23          - 94203.6220      -     -    0s
+     0     0 94203.6210    0   23          - 94203.6210      -     -    0s
+     0     0 84829.5056    0   30          - 84829.5056      -     -    0s
+     0     0 84407.9822    0   30          - 84407.9822      -     -    0s
+     0     0 84407.9822    0   30          - 84407.9822      -     -    0s
+     0     0 84102.1922    0   28          - 84102.1922      -     -    0s
+     0     0 84010.4106    0   25          - 84010.4106      -     -    0s
+     0     0 84007.9981    0   29          - 84007.9981      -     -    0s
+     0     0 83890.1195    0   24          - 83890.1195      -     -    0s
+     0     0 83797.5809    0   29          - 83797.5809      -     -    0s
+     0     0 83346.7030    0   27          - 83346.7030      -     -    0s
+     0     0 83192.8264    0   28          - 83192.8264      -     -    0s
+     0     0 83192.8264    0   28          - 83192.8264      -     -    0s
+     0     0 83192.8264    0   28          - 83192.8264      -     -    0s
+     0     0 83192.8264    0   28          - 83192.8264      -     -    0s
+     0     0 77107.3795    0   22          - 77107.3795      -     -    0s
+     0     0 77075.7336    0   28          - 77075.7336      -     -    0s
+H    0     0                    -1112.757730 77075.5189  7027%     -    0s
+     0     0 77072.6150    0   28 -1112.7577 77072.6150  7026%     -    0s
+     0     0 77030.4174    0   28 -1112.7577 77030.4174  7022%     -    0s
+     0     0 77018.3910    0   30 -1112.7577 77018.3910  7021%     -    0s
+     0     0 77006.9500    0   30 -1112.7577 77006.9500  7020%     -    0s
+     0     0 77006.4022    0   30 -1112.7577 77006.4022  7020%     -    0s
+     0     0 76974.6009    0   29 -1112.7577 76974.6009  7017%     -    0s
+     0     0 76973.4609    0   30 -1112.7577 76973.4609  7017%     -    0s
+     0     0 76955.0197    0   29 -1112.7577 76955.0197  7016%     -    0s
+H    0     0                    -1083.371431 76955.0197  7203%     -    0s
+     0     0 76952.9405    0   28 -1083.3714 76952.9405  7203%     -    0s
+     0     0 76910.9873    0   28 -1083.3714 76910.9873  7199%     -    0s
+     0     0 76908.7175    0   28 -1083.3714 76908.7175  7199%     -    0s
+     0     0 76905.2910    0   26 -1083.3714 76905.2910  7199%     -    0s
+H    0     0                    -1067.009368 76905.2910  7308%     -    0s
+     0     0 62256.9223    0   30 -1067.0094 62256.9223  5935%     -    0s
+H    0     0                    2942.6497915 62256.9223  2016%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Implied bound: 9
+  MIR: 2
+  Flow cover: 2
+  RLT: 5
+
+Explored 1 nodes (830 simplex iterations) in 0.24 seconds (0.07 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 4: 2942.65 -1067.01 -1083.37 -1112.76 
+
+Optimization achieved user objective limit
+Best objective 2.942649791519e+03, best bound 6.225692226463e+04, gap 2015.6756%
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:26 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0xd79f7d9b
+Model has 7 linear objective coefficients
+Model has 12 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [4e-01, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [4e-01, 7e+03]
+  QObjective range [7e-02, 3e+00]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [2e+00, 3e+02]
+Presolve removed 216 rows and 345 columns
+Presolve time: 0.00s
+Presolved: 151 rows, 168 columns, 532 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 3 quadratic constraint(s)
+Presolved model has 18 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 156 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 4.151002e+05, 77 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 415100.244    0   29          - 415100.244      -     -    0s
+     0     0 388199.357    0   30          - 388199.357      -     -    0s
+     0     0 387918.651    0   32          - 387918.651      -     -    0s
+     0     0 387918.651    0   32          - 387918.651      -     -    0s
+     0     0 348253.056    0   24          - 348253.056      -     -    0s
+     0     0 348224.838    0   23          - 348224.838      -     -    0s
+     0     0 348224.838    0   24          - 348224.838      -     -    0s
+     0     0 348153.363    0   26          - 348153.363      -     -    0s
+     0     0 348153.363    0   24          - 348153.363      -     -    0s
+     0     0 348131.930    0   24          - 348131.930      -     -    0s
+     0     0 348125.319    0   23          - 348125.319      -     -    0s
+     0     0 348119.863    0   27          - 348119.863      -     -    0s
+     0     0 312508.973    0   30          - 312508.973      -     -    0s
+     0     0 307468.596    0   30          - 307468.596      -     -    0s
+     0     0 307468.596    0   31          - 307468.596      -     -    0s
+     0     0 307468.596    0   28          - 307468.596      -     -    0s
+     0     0 306235.530    0   33          - 306235.530      -     -    0s
+     0     0 304750.044    0   32          - 304750.044      -     -    0s
+     0     0 303777.437    0   32          - 303777.437      -     -    0s
+     0     0 303583.807    0   32          - 303583.807      -     -    0s
+     0     0 302262.365    0   29          - 302262.365      -     -    0s
+H    0     0                    -12850.13729 302110.349  2451%     -    0s
+     0     0 302110.349    0   31 -12850.137 302110.349  2451%     -    0s
+     0     0 302073.466    0   28 -12850.137 302073.466  2451%     -    0s
+     0     0 302069.701    0   27 -12850.137 302069.701  2451%     -    0s
+     0     0 301992.237    0   30 -12850.137 301992.237  2450%     -    0s
+H    0     0                    -12134.14145 301990.813  2589%     -    0s
+     0     0 301990.813    0   31 -12134.141 301990.813  2589%     -    0s
+     0     0 301990.813    0   31 -12134.141 301990.813  2589%     -    0s
+H    0     0                    -6159.377178 301990.813  5003%     -    0s
+     0     0 276108.139    0   30 -6159.3772 276108.139  4583%     -    0s
+     0     2 275943.361    0   30 -6159.3772 275943.361  4580%     -    0s
+H   34    36                    14183.413366 268128.641  1790%  24.3    0s
+
+Cutting planes:
+  Gomory: 1
+  Implied bound: 14
+  MIR: 3
+  Flow cover: 10
+  RLT: 15
+  Relax-and-lift: 1
+  PSD: 5
+
+Explored 51 nodes (1581 simplex iterations) in 0.23 seconds (0.09 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 4: 14183.4 -6159.38 -12134.1 -12850.1 
+
+Optimization achieved user objective limit
+Best objective 1.418341336576e+04, best bound 2.681286408696e+05, gap 1790.4380%
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:31 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0x156dd97c
+Model has 7 linear objective coefficients
+Model has 12 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e-03, 9e+03]
+  QObjective range [3e-04, 2e-01]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [2e+00, 3e+02]
+Presolve removed 216 rows and 345 columns
+Presolve time: 0.00s
+Presolved: 154 rows, 168 columns, 538 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 21 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 156 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 1.733110e+03, 86 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1733.11019    0   33          - 1733.11019      -     -    0s
+     0     0 1680.46029    0   31          - 1680.46029      -     -    0s
+     0     0 1680.46029    0   32          - 1680.46029      -     -    0s
+     0     0 1360.66729    0   30          - 1360.66729      -     -    0s
+     0     0 1352.52273    0   28          - 1352.52273      -     -    0s
+     0     0 1313.26409    0   26          - 1313.26409      -     -    0s
+     0     0 1312.98453    0   27          - 1312.98453      -     -    0s
+     0     0 1312.98453    0   27          - 1312.98453      -     -    0s
+     0     0 1312.98385    0   27          - 1312.98385      -     -    0s
+     0     0 1312.98385    0   27          - 1312.98385      -     -    0s
+     0     0 1312.83833    0   27          - 1312.83833      -     -    0s
+     0     0 1312.83833    0   18          - 1312.83833      -     -    0s
+     0     0 1312.83833    0   19          - 1312.83833      -     -    0s
+     0     0 1310.82905    0   21          - 1310.82905      -     -    0s
+     0     0 1310.28430    0   19          - 1310.28430      -     -    0s
+     0     0 1309.79394    0   17          - 1309.79394      -     -    0s
+     0     0 1309.70628    0   16          - 1309.70628      -     -    0s
+     0     0 1309.63093    0   18          - 1309.63093      -     -    0s
+     0     0 1309.54694    0   18          - 1309.54694      -     -    0s
+     0     0 1309.54693    0   18          - 1309.54693      -     -    0s
+     0     0 1309.54693    0   18          - 1309.54693      -     -    0s
+     0     2 1309.54693    0   18          - 1309.54693      -     -    0s
+H    2     4                    -304.6647883 1309.51068   530%   7.5    0s
+H    8    12                    -298.9386418 1306.98099   537%   8.0    0s
+H  228   120                      57.7518686 1278.18215  2113%   8.9    0s
+
+Cutting planes:
+  Gomory: 2
+  Implied bound: 14
+  MIR: 2
+  Flow cover: 7
+  RLT: 12
+  Relax-and-lift: 3
+
+Explored 238 nodes (2541 simplex iterations) in 0.26 seconds (0.10 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 3: 57.7519 -298.939 -304.665 
+
+Optimization achieved user objective limit
+Best objective 5.775186862768e+01, best bound 1.278182152782e+03, gap 2113.2308%
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:35 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0x1af2de87
+Model has 7 linear objective coefficients
+Model has 12 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [3e-03, 9e+03]
+  QObjective range [6e-04, 2e-01]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [2e+00, 3e+02]
+Presolve removed 216 rows and 345 columns
+Presolve time: 0.00s
+Presolved: 154 rows, 168 columns, 538 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 21 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 156 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 2.176155e+03, 89 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2176.15549    0   35          - 2176.15549      -     -    0s
+     0     0 2076.33387    0   30          - 2076.33387      -     -    0s
+     0     0 2076.33387    0   30          - 2076.33387      -     -    0s
+     0     0 1479.35448    0   33          - 1479.35448      -     -    0s
+     0     0 1415.16245    0   26          - 1415.16245      -     -    0s
+     0     0 1399.67833    0   25          - 1399.67833      -     -    0s
+     0     0 1384.64378    0   31          - 1384.64378      -     -    0s
+     0     0 1377.00807    0   31          - 1377.00807      -     -    0s
+     0     0 1377.00807    0   32          - 1377.00807      -     -    0s
+     0     0 1377.00807    0   25          - 1377.00807      -     -    0s
+     0     0 1351.27271    0   32          - 1351.27271      -     -    0s
+     0     0 1341.95879    0   30          - 1341.95879      -     -    0s
+     0     0 1331.11388    0   25          - 1331.11388      -     -    0s
+     0     0 1330.20668    0   27          - 1330.20668      -     -    0s
+     0     0 1330.19151    0   26          - 1330.19151      -     -    0s
+     0     0 1330.14332    0   27          - 1330.14332      -     -    0s
+     0     0 1330.13063    0   27          - 1330.13063      -     -    0s
+H    0     0                     103.6810032 1330.13063  1183%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Implied bound: 7
+  MIR: 1
+  Flow cover: 5
+  RLT: 13
+  Relax-and-lift: 3
+
+Explored 1 nodes (506 simplex iterations) in 0.12 seconds (0.03 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 1: 103.681 
+
+Optimization achieved user objective limit
+Best objective 1.036810032030e+02, best bound 1.330130634039e+03, gap 1182.9068%
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:35:45 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 5.2160266077472734e+01
+Set parameter BestBdStop to value 5.2160266077472734e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  5.2160266077472734e+01
+BestBdStop  5.2160266077472734e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 315 rows, 499 columns and 1008 nonzeros (Max)
+Model fingerprint: 0xf3d904df
+Model has 4 linear objective coefficients
+Model has 3 quadratic objective terms
+Model has 9 quadratic constraints
+Model has 168 SOS constraints
+Variable types: 499 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+04]
+  QObjective range [2e-01, 2e-01]
+  Bounds range     [1e-03, 9e+02]
+  RHS range        [6e+00, 3e+02]
+Presolve removed 223 rows and 352 columns
+Presolve time: 0.00s
+Presolved: 132 rows, 152 columns, 483 nonzeros
+Presolved model has 44 SOS constraint(s)
+Presolved model has 12 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 142 continuous, 10 integer (10 binary)
+
+Root relaxation: objective 1.127479e+03, 63 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1127.47899    0   26          - 1127.47899      -     -    0s
+     0     0 1127.47899    0   10          - 1127.47899      -     -    0s
+     0     0 1127.47899    0   10          - 1127.47899      -     -    0s
+     0     0 1117.13726    0   13          - 1117.13726      -     -    0s
+     0     0 1117.13726    0   12          - 1117.13726      -     -    0s
+     0     0 1117.13726    0   12          - 1117.13726      -     -    0s
+     0     0 1117.13726    0   12          - 1117.13726      -     -    0s
+     0     0 1117.13726    0   10          - 1117.13726      -     -    0s
+H    0     0                    -396.1716457 1117.13726   382%     -    0s
+     0     0 1117.13726    0    7 -396.17165 1117.13726   382%     -    0s
+     0     0 1090.77292    0    8 -396.17165 1090.77292   375%     -    0s
+     0     0 1044.81674    0    8 -396.17165 1044.81674   364%     -    0s
+     0     2 1044.81674    0    8 -396.17165 1044.81674   364%     -    0s
+H   35    38                     -10.9205967  181.79929  1765%   7.2    0s
+H   56    32                       0.0000001  181.79929      -   6.6    0s
+*  111    21              11       0.0000001  118.98906      -   4.6    0s
+*  122    21               8       0.0000002  118.96782      -   4.5    0s
+
+Cutting planes:
+  RLT: 2
+
+Explored 155 nodes (949 simplex iterations) in 0.19 seconds (0.07 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 5: 1.85637e-07 1.432e-07 1.42103e-07 ... -396.172
+
+Optimization achieved user objective limit
+Best objective 1.421030901838e-07, best bound 1.942571543623e-06, gap -

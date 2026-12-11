@@ -1,0 +1,18 @@
+Job 30731581 on n-62-29-24, cores=4, case='case118', soft limit=169200s, started Fri Dec 11 14:37:01 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  case118
+C(a_star):  125947.87268004172
+epsilon:  1259.4787268004172
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  527.7548160552979  seconds
+Optimal omega:  9.99995177586273 Optimal p:  0.0

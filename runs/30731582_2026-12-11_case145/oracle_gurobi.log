@@ -1,0 +1,132 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 15:08:05 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 7.9147111199822713e+04
+Set parameter BestBdStop to value 7.9147111199822713e+04
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  7.9147111199822713e+04
+BestBdStop  7.9147111199822713e+04
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 158558 rows, 258670 columns and 613628 nonzeros (Max)
+Model fingerprint: 0xec4415a7
+Model has 100 linear objective coefficients
+Model has 200 quadratic objective terms
+Model has 2500 quadratic constraints
+Model has 97512 SOS constraints
+Variable types: 258670 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [4e-03, 1e+05]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [3e-01, 2e+01]
+  QObjective range [5e-06, 9e-01]
+  Bounds range     [1e-03, 3e+06]
+  RHS range        [6e-01, 9e+07]
+Presolve removed 96797 rows and 145558 columns
+Presolve time: 1.60s
+Presolved: 72062 rows, 113314 columns, 347284 nonzeros
+Presolved model has 48751 SOS constraint(s)
+Presolved model has 2700 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 113309 continuous, 5 integer (5 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with primal simplex
+
+Extra simplex iterations after uncrush: 193
+
+Root relaxation: objective 9.810961e+09, 6651 iterations, 1.11 seconds (0.71 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 9.8110e+09    0 3682          - 9.8110e+09      -     -    3s
+     0     0 9.8110e+09    0 3835          - 9.8110e+09      -     -    4s
+     0     0 9.8110e+09    0 4290          - 9.8110e+09      -     -  116s
+     0     0 9.8110e+09    0 4305          - 9.8110e+09      -     -  118s
+     0     0 9.8110e+09    0 4356          - 9.8110e+09      -     -  119s
+     0     0 9.8110e+09    0 4381          - 9.8110e+09      -     -  120s
+     0     0 9.8110e+09    0 4444          - 9.8110e+09      -     -  121s
+     0     0 9.8110e+09    0 4479          - 9.8110e+09      -     -  122s
+     0     0 9.8110e+09    0 4500          - 9.8110e+09      -     -  122s
+     0     0 9.8110e+09    0 4510          - 9.8110e+09      -     -  123s
+     0     0 9.8110e+09    0 4535          - 9.8110e+09      -     -  124s
+     0     0 9.8109e+09    0 4278          - 9.8109e+09      -     -  127s
+     0     0 9.8109e+09    0 4287          - 9.8109e+09      -     -  127s
+     0     0 9.8109e+09    0 4264          - 9.8109e+09      -     -  130s
+     0     0 9.8109e+09    0 4267          - 9.8109e+09      -     -  130s
+     0     0 9.8109e+09    0 4268          - 9.8109e+09      -     -  131s
+     0     0 9.8109e+09    0 4269          - 9.8109e+09      -     -  132s
+     0     0 9.8109e+09    0 4269          - 9.8109e+09      -     -  132s
+     0     0 9.8109e+09    0 4266          - 9.8109e+09      -     -  133s
+     0     0 9.8109e+09    0 4245          - 9.8109e+09      -     -  133s
+     0     0 9.8109e+09    0 4266          - 9.8109e+09      -     -  134s
+     0     0 9.8109e+09    0 4267          - 9.8109e+09      -     -  134s
+     0     0 9.8109e+09    0 4262          - 9.8109e+09      -     -  135s
+     0     0 9.8109e+09    0 4262          - 9.8109e+09      -     -  135s
+     0     0 9.8109e+09    0 4262          - 9.8109e+09      -     -  136s
+     0     0  postponed    0               - 9.8109e+09      -     -  153s
+     0     0 9.8109e+09    0 3287          - 9.8109e+09      -     -  234s
+     0     0 9.8109e+09    0 5023          - 9.8109e+09      -     -  246s
+     0     2 9.8109e+09    0 5075          - 9.8109e+09      -     -  400s
+     3     2 9.8109e+09    2 5362          - 9.8109e+09      -   705  406s
+     7     2 9.8109e+09    4 5363          - 9.8109e+09      -  3676  414s
+     9     2 9.8109e+09    5 5362          - 9.8109e+09      -  7395  429s
+    11     1 infeasible    6               - 9.8109e+09      -  6056  445s
+    12     2  postponed    6               - 9.8109e+09      -  5987  477s
+    13     3 9.8109e+09    7 4650          - 9.8109e+09      -  5877  494s
+    14     4 9.8109e+09    8 4669          - 9.8109e+09      -  5466  512s
+    17     5 infeasible    9               - 9.8109e+09      -  9724  519s
+    22     4 infeasible   10               - 9.8109e+09      -  9651  529s
+    29     4 9.8109e+09   11 4801          - 9.8109e+09      - 10129  538s
+    33     4 9.8109e+09   12 4802          - 9.8109e+09      -  9806  546s
+    45     4 9.8109e+09   15 3982          - 9.8109e+09      -  9706  553s
+    53     6 infeasible   16               - 9.8109e+09      -  8744  572s
+    59     6 infeasible   20               - 9.8109e+09      -  8171  588s
+    61     7 infeasible   21               - 9.8109e+09      -  8058  642s
+    68     7 9.8109e+09   19 4748          - 9.8109e+09      -  9288  653s
+    76     6 infeasible   21               - 9.8109e+09      -  8599  663s
+    81     5 9.8109e+09   23 7302          - 9.8109e+09      -  8930  685s
+    84     5 9.8109e+09   24 7300          - 9.8109e+09      -  8854  693s
+    94     6 9.8109e+09   26 7346          - 9.8109e+09      -  8716  711s
+    99     7  postponed   28               - 9.8109e+09      -  8295  728s
+   106     3 infeasible   29               - 9.8109e+09      -  8035  747s
+   110     4  postponed   30               - 9.8109e+09      -  8559  765s
+   111     5 9.8109e+09   24 4785          - 9.8109e+09      -  8579  784s
+   112     4 infeasible   25               - 9.8109e+09      -  8738  803s
+   117     7 9.8109e+09   31 4388          - 9.8109e+09      -  8602  823s
+   122     9 9.8109e+09   32 4388          - 9.8109e+09      -  8454  834s
+   128     9 infeasible   33               - 9.8109e+09      -  8319  881s
+   138     8 9.8109e+09   35 4416          - 9.8109e+09      -  8953  909s
+   151     9  postponed   37               - 9.8109e+09      -  8381  962s
+   158    11 9.8109e+09   38 4276          - 9.8109e+09      -  8901  984s
+   170    13 9.8109e+09   42 4262          - 9.8109e+09      -  8293 1007s
+   184    13 9.8109e+09   46 4248          - 9.8109e+09      -  8277 1043s
+   204    11 infeasible   49               - 9.8109e+09      -  7611 1076s
+   208    14 infeasible   40               - 9.8109e+09      -  7598 1102s
+   219    10 infeasible   38               - 9.8109e+09      -  7392 1158s
+   229    12 infeasible   39               - 9.8109e+09      -  7450 1187s
+   245    13 infeasible   32               - 9.8109e+09      -  7315 1217s
+   270    15 9.8109e+09   33 4612          - 9.8109e+09      -  6974 1282s
+   288    13 9.8109e+09   36 4650          - 9.8109e+09      -  7445 1348s
+   304    15 9.8109e+09   38 4598          - 9.8109e+09      -  7592 1386s
+   318    20  postponed   40               - 9.8109e+09      -  7775 1415s
+   335    19 infeasible   41               - 9.8109e+09      -  7740 1470s
+   352    25  postponed   42               - 9.8109e+09      -  7687 1501s
+   382    27 infeasible   43               - 9.8109e+09      -  7517 1540s
+   414    26 infeasible   74               - 9.8109e+09      -  7155 1596s
+   427    34 infeasible   65               - 9.8109e+09      -  7501 1639s

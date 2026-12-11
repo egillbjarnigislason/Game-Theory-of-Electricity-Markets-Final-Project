@@ -1,0 +1,59 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 15:05:28 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 6.7134268825712340e+01
+Set parameter BestBdStop to value 6.7134268825712340e+01
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  6.7134268825712340e+01
+BestBdStop  6.7134268825712340e+01
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 45827 rows, 64474 columns and 154760 nonzeros (Max)
+Model fingerprint: 0x403420d9
+Model has 70 linear objective coefficients
+Model has 140 quadratic objective terms
+Model has 1225 quadratic constraints
+Model has 17352 SOS constraints
+Variable types: 64474 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+06]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [2e+05, 2e+05]
+  QObjective range [3e+04, 3e+05]
+  Bounds range     [1e-03, 3e+03]
+  RHS range        [1e-02, 2e+03]
+Presolve removed 40413 rows and 53085 columns
+Presolve time: 0.21s
+Presolved: 10490 rows, 11531 columns, 48713 nonzeros
+Presolved model has 4680 SOS constraint(s)
+Presolved model has 35 quadratic constraint(s)
+Presolved model has 1330 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 11531 continuous, 0 integer (0 binary)
+
+Root relaxation: infeasible, 417 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 infeasible    0               - infeasible      -     -    0s
+
+Explored 1 nodes (417 simplex iterations) in 0.27 seconds (0.18 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 0
+No other solutions better than -1e+100
+
+Model is infeasible or unbounded
+Best objective -, best bound -, gap -

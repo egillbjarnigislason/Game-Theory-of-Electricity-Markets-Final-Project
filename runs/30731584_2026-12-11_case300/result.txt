@@ -1,0 +1,20 @@
+Job 30731584 on n-62-29-11, cores=4, case='case300', soft limit=169200s, started Fri Dec 11 14:37:42 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+gen vm_pu > bus max_vm_pu for gens [18 27 28]. Setting bus limit for these gens.
+gen vm_pu < bus min_vm_pu for gens [22]. Setting bus limit for these gens.
+Case loaded:  case300
+C(a_star):  706240.2702937394
+epsilon:  7062.402702937394
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  1688.9927027225494  seconds
+Optimal omega:  9.99995177586273 Optimal p:  0.0

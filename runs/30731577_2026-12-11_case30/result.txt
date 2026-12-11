@@ -1,0 +1,58 @@
+Job 30731577 on n-62-29-28, cores=4, case='case30', soft limit=169200s, started Fri Dec 11 14:35:44 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  case30
+C(a_star):  565.2059664000021
+epsilon:  5.652059664000022
+Iteration:  1
+Golden search converged after 27 iterations.
+Golden search finished in  18.765905618667603  seconds
+Optimal omega:  18.483869696874294 Optimal p:  0.0
+Separation oracle finished in  24.198468446731567  seconds
+Val:  322401660.0952439 Objective upper bound:  1589885758.6275196
+POA bound from iteration:  2812931.662335533
+Current best POA bound:  2812931.662335533
+Iteration:  2
+Golden search converged after 27 iterations.
+Golden search finished in  18.55420160293579  seconds
+Optimal omega:  14.293691156991311 Optimal p:  1.1500340241549498
+Separation oracle finished in  12.049473285675049  seconds
+Val:  86.38357960332405 Objective upper bound:  561.9435047730614
+POA bound from iteration:  2.14426185998669
+Current best POA bound:  2.14426185998669
+Iteration:  3
+Golden search converged after 27 iterations.
+Golden search finished in  21.22933340072632  seconds
+Optimal omega:  10.341519552752183 Optimal p:  0.0
+Separation oracle finished in  11.114607095718384  seconds
+Val:  101286647.42923427 Objective upper bound:  1004987911.0831571
+POA bound from iteration:  1778091.476076027
+Current best POA bound:  2.14426185998669
+Iteration:  4
+Golden search converged after 27 iterations.
+Golden search finished in  22.55984354019165  seconds
+Optimal omega:  7.702254231618507 Optimal p:  1.0607981815797816
+Separation oracle finished in  10.717522859573364  seconds
+Val:  28.388782729393256 Objective upper bound:  924.293453200201
+POA bound from iteration:  2.6961196540110706
+Current best POA bound:  2.14426185998669
+Iteration:  5
+Golden search converged after 27 iterations.
+Golden search finished in  2.030400514602661  seconds
+Optimal omega:  7.702254231618507 Optimal p:  1.0607986183361564
+Separation oracle finished in  9.452871322631836  seconds
+Val:  105.29644993348938 Objective upper bound:  1620.3488578611514
+POA bound from iteration:  3.927627622604688
+Current best POA bound:  2.14426185998669
+Iteration:  6
+Golden search converged after 27 iterations.
+Golden search finished in  23.698165893554688  seconds
+Optimal omega:  7.09044782136855 Optimal p:  0.0

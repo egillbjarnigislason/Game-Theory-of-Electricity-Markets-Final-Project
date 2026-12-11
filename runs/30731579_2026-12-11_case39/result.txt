@@ -1,0 +1,75 @@
+Job 30731579 on n-62-29-20, cores=4, case='case39', soft limit=169200s, started Fri Dec 11 14:36:18 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+gen vm_pu > bus max_vm_pu for gens [5]. Setting bus limit for these gens.
+Case loaded:  case39
+C(a_star):  41263.940785732164
+epsilon:  412.63940785732166
+Iteration:  1
+Golden search converged after 32 iterations.
+Golden search finished in  48.44080591201782  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.086346389282647
+Separation oracle finished in  1192.3522441387177  seconds
+Val:  6557.255246409244 Objective upper bound:  6561.119798919739
+POA bound from iteration:  1.2453501023063043
+Current best POA bound:  1.2453501023063043
+Iteration:  2
+Golden search converged after 32 iterations.
+Golden search finished in  4.831634759902954  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.151113831915595
+Separation oracle finished in  230.3807361125946  seconds
+Val:  3186.356142324541 Objective upper bound:  12317.400099629624
+POA bound from iteration:  1.4496165891677237
+Current best POA bound:  1.2453501023063043
+Iteration:  3
+Golden search converged after 32 iterations.
+Golden search finished in  4.761094331741333  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.175706041514311
+Separation oracle finished in  10.431443452835083  seconds
+Val:  1124.8548091233388 Objective upper bound:  104145.48914101301
+POA bound from iteration:  3.6995922035704423
+Current best POA bound:  1.2453501023063043
+Iteration:  4
+Golden search converged after 32 iterations.
+Golden search finished in  5.017750263214111  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.1868868004393238
+Separation oracle finished in  58.42280578613281  seconds
+Val:  487.38167581621383 Objective upper bound:  6455.136229784213
+POA bound from iteration:  1.343322082840083
+Current best POA bound:  1.2453501023063043
+Iteration:  5
+Golden search converged after 32 iterations.
+Golden search finished in  5.061816215515137  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.1910015875986666
+Separation oracle finished in  1518.4774928092957  seconds
+Val:  1066.9416008397675 Objective upper bound:  5001.049580942454
+POA bound from iteration:  1.3121981937810714
+Current best POA bound:  1.2453501023063043
+Iteration:  6
+Golden search converged after 32 iterations.
+Golden search finished in  4.901883840560913  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.20351112804136
+Separation oracle finished in  358.91770362854004  seconds
+Val:  629.3230374881095 Objective upper bound:  2189.7937818232313
+POA bound from iteration:  1.2565791031335596
+Current best POA bound:  1.2453501023063043
+Iteration:  7
+Golden search converged after 32 iterations.
+Golden search finished in  4.751136064529419  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.2115258977347876
+Separation oracle finished in  61.525678873062134  seconds
+Val:  454.87031411803764 Objective upper bound:  2346.600838485494
+POA bound from iteration:  1.2683939717432904
+Current best POA bound:  1.2453501023063043
+Iteration:  8
+Golden search converged after 32 iterations.
+Golden search finished in  4.854953289031982  seconds
+Optimal omega:  399.99995893972175 Optimal p:  1.2203542500224942

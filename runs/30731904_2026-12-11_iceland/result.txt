@@ -1,0 +1,28 @@
+Job 30731904 on n-62-29-14, cores=4, case='iceland', soft limit=169200s, started Fri Dec 11 14:53:26 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  iceland
+C(a_star):  6713.426882571233
+epsilon:  67.13426882571234
+Iteration:  1
+Golden search converged after 30 iterations.
+Golden search finished in  689.5626535415649  seconds
+Optimal omega:  9.515691807389082 Optimal p:  0.0
+Traceback (most recent call last):
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/main.py", line 129, in <module>
+    (new_a, val, objective_upper_bound) = so.separation_oracle(
+                                          ^^^^^^^^^^^^^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/separation_oracle.py", line 403, in separation_oracle
+    model, objective_upper_bound, has_solution = runModel(
+                                                 ^^^^^^^^^
+  File "/zhome/52/3/223146/Game-Theory-of-Electricity-Markets-Final-Project/separation_oracle.py", line 68, in runModel
+    raise RuntimeError(
+RuntimeError: Separation oracle solve failed: infeasibleOrUnbounded. Check the KKT model.

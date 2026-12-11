@@ -1,0 +1,2 @@
+iteration,elapsed_s,omega,lower_bound_p,val,oracle_bound,iteration_upper_bound,best_upper_bound
+1,41.3,5.301330520389786,0.0,110120927.17501312,802010333.5978979,96125.09774130907,96125.09774130907

@@ -1,0 +1,66 @@
+
+Gurobi 13.0.0 (linux64) logging started Fri Dec 11 14:37:31 2026
+
+Set parameter LogFile to value "oracle_gurobi.log"
+Set parameter BestObjStop to value 4.1006735303683485e+02
+Set parameter BestBdStop to value 4.1006735303683485e+02
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+BestObjStop  4.1006735303683485e+02
+BestBdStop  4.1006735303683485e+02
+TSPort  4195
+NonConvex  2
+Threads  4
+
+Optimize a model with 4871 rows, 7606 columns and 16948 nonzeros (Max)
+Model fingerprint: 0x017f2ad0
+Model has 14 linear objective coefficients
+Model has 28 quadratic objective terms
+Model has 49 quadratic constraints
+Model has 2672 SOS constraints
+Variable types: 7606 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-01, 7e+03]
+  QMatrix range    [2e+00, 2e+00]
+  QLMatrix range   [1e+00, 1e+00]
+  Objective range  [3e+05, 6e+05]
+  QObjective range [3e+02, 3e+04]
+  Bounds range     [1e-03, 7e+03]
+  RHS range        [2e+00, 1e+04]
+Presolve removed 3322 rows and 4986 columns
+Presolve time: 0.03s
+Presolved: 1781 rows, 2650 columns, 7577 nonzeros
+Presolved model has 1008 SOS constraint(s)
+Presolved model has 7 quadratic constraint(s)
+Presolved model has 70 bilinear constraint(s)
+
+Solving non-convex MIQCP to global optimality
+
+Variable types: 2650 continuous, 0 integer (0 binary)
+Warning: switch to quad precision
+
+Root relaxation: objective 1.254883e+11, 733 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.2549e+11    0  168          - 1.2549e+11      -     -    0s
+     0     0 1.2540e+11    0  207          - 1.2540e+11      -     -    0s
+     0     0 1.2481e+11    0  187          - 1.2481e+11      -     -    0s
+     0     0 infeasible    0               - infeasible      -     -    0s
+
+Cutting planes:
+  RLT: 8
+
+Explored 1 nodes (1147 simplex iterations) in 0.16 seconds (0.09 work units)
+Thread count was 4 (of 20 available processors)
+
+Solution count 0
+No other solutions better than -1e+100
+
+Model is infeasible or unbounded
+Best objective -, best bound -, gap -

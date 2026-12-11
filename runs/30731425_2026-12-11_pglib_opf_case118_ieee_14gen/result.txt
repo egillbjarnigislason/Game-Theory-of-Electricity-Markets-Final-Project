@@ -1,0 +1,18 @@
+Job 30731425 on n-62-29-31, cores=4, case='ieee data/modified cases/case118_modified/pglib_opf_case118_ieee_14gen.m', soft limit=169200s, started Fri Dec 11 14:28:56 CET 2026
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "AlmaLinux 9.9 (Chartreuse Bobcat)")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 4 threads
+
+Non-default parameters:
+TSPort  4195
+Threads  4
+
+------------------------------------------------------------
+Case loaded:  pglib_opf_case118_ieee_14gen
+C(a_star):  90103.2692223574
+epsilon:  901.032692223574
+Iteration:  1
+Golden search converged after 24 iterations.
+Golden search finished in  113.98299360275269  seconds
+Optimal omega:  9.999951776003972 Optimal p:  1.2887417226247526
