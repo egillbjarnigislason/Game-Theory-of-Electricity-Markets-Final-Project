@@ -56,3 +56,84 @@ Iteration:  6
 Golden search converged after 27 iterations.
 Golden search finished in  23.698165893554688  seconds
 Optimal omega:  7.09044782136855 Optimal p:  0.0
+Separation oracle finished in  7308.033921003342  seconds
+Val:  19383704.307694096 Objective upper bound:  156935848.28520808
+POA bound from iteration:  277661.3440314304
+Current best POA bound:  2.14426185998669
+Iteration:  7
+Golden search converged after 27 iterations.
+Golden search finished in  20.848037481307983  seconds
+Optimal omega:  7.416175497728597 Optimal p:  1.1724226006740848
+Separation oracle finished in  2908.6661417484283  seconds
+Val:  15.909658559804143 Objective upper bound:  178.64069810278886
+POA bound from iteration:  1.4884856090683787
+Current best POA bound:  1.4884856090683787
+Iteration:  8
+Golden search converged after 27 iterations.
+Golden search finished in  30.23127818107605  seconds
+Optimal omega:  6.0734231879329155 Optimal p:  1.1804808317549034
+Separation oracle finished in  4.9664835929870605  seconds
+Val:  24.706807812719035 Objective upper bound:  334.49748422908715
+POA bound from iteration:  1.772296035616994
+Current best POA bound:  1.4884856090683787
+Iteration:  9
+Golden search converged after 27 iterations.
+Golden search finished in  32.20989799499512  seconds
+Optimal omega:  7.571382995811783 Optimal p:  1.1904905225018942
+Separation oracle finished in  12.520071506500244  seconds
+Val:  9.035527245618937 Objective upper bound:  205.52299987142806
+POA bound from iteration:  1.5541154877167471
+Current best POA bound:  1.4884856090683787
+Iteration:  10
+Golden search converged after 27 iterations.
+Golden search finished in  30.25091314315796  seconds
+Optimal omega:  7.52236662746578 Optimal p:  1.198175395032589
+Separation oracle finished in  81.9839129447937  seconds
+Val:  13.099702503354024 Objective upper bound:  194.09860744850593
+POA bound from iteration:  1.5415875650859043
+Current best POA bound:  1.4884856090683787
+Iteration:  11
+Golden search converged after 27 iterations.
+Golden search finished in  31.28531503677368  seconds
+Optimal omega:  7.4750070469031495 Optimal p:  1.2127561149692625
+Separation oracle finished in  1634.082686662674  seconds
+Val:  11.590487135091962 Objective upper bound:  210.57522682406636
+POA bound from iteration:  1.5853198162431448
+Current best POA bound:  1.4884856090683787
+Iteration:  12
+Golden search converged after 27 iterations.
+Golden search finished in  30.528220176696777  seconds
+Optimal omega:  7.451751376200465 Optimal p:  1.2264699561001515
+Separation oracle finished in  804.1684441566467  seconds
+Val:  7.4324766425121425 Objective upper bound:  234.52560890667138
+POA bound from iteration:  1.641408266819779
+Current best POA bound:  1.4884856090683787
+Iteration:  13
+Golden search converged after 27 iterations.
+Golden search finished in  39.28100872039795  seconds
+Optimal omega:  7.945298646626149 Optimal p:  1.2287012252589056
+Separation oracle finished in  1119.568740606308  seconds
+Val:  8.884896203028916 Objective upper bound:  202.71813974542408
+POA bound from iteration:  1.587363645326068
+Current best POA bound:  1.4884856090683787
+Iteration:  14
+Golden search converged after 27 iterations.
+Golden search finished in  33.03078079223633  seconds
+Optimal omega:  7.371036636110277 Optimal p:  1.2328090891606975
+Separation oracle finished in  2492.868231534958  seconds
+Val:  9.38507153547232 Objective upper bound:  148.84227764626485
+POA bound from iteration:  1.4961507495368154
+Current best POA bound:  1.4884856090683787
+Iteration:  15
+Golden search converged after 27 iterations.
+Golden search finished in  48.83194613456726  seconds
+Optimal omega:  36.923034890129905 Optimal p:  1.273381026482853
+Separation oracle finished in  2.7639753818511963  seconds
+Val:  None Objective upper bound:  1.34344633194155
+POA bound from iteration:  1.2757579411154043
+Current best POA bound:  1.2757579411154043
+poa_bound (using epsilon):  1.283381026482853
+poa_bound (using oracle upper bound):  1.2757579411154043
+Iterations:  15
+Main algorithm finished in  16842.17778301239  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).

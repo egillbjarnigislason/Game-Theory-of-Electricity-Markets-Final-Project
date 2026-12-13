@@ -16,3 +16,20 @@ Iteration:  1
 Golden search converged after 24 iterations.
 Golden search finished in  20.603341341018677  seconds
 Optimal omega:  9.999951776410654 Optimal p:  1.2665956538848606
+Separation oracle finished in  17004.5111413002  seconds
+Val:  756.815404239489 Objective upper bound:  756.8154042394744
+POA bound from iteration:  1.2787133846975778
+Current best POA bound:  1.2787133846975778
+Iteration:  2
+Golden search converged after 24 iterations.
+Golden search finished in  10.110991477966309  seconds
+Optimal omega:  9.999951776410654 Optimal p:  1.2787128793936733
+Separation oracle finished in  1.6757917404174805  seconds
+Val:  None Objective upper bound:  0.03155890296329744
+POA bound from iteration:  1.2787133846982544
+Current best POA bound:  1.2787133846975778
+poa_bound (using epsilon):  1.2887128793936733
+poa_bound (using oracle upper bound):  1.2787133846982544
+Iterations:  2
+Main algorithm finished in  17037.425669431686  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).

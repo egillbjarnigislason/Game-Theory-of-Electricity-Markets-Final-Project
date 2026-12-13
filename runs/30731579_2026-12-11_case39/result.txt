@@ -73,3 +73,12 @@ Iteration:  8
 Golden search converged after 32 iterations.
 Golden search finished in  4.854953289031982  seconds
 Optimal omega:  399.99995893972175 Optimal p:  1.2203542500224942
+Separation oracle finished in  865.0309829711914  seconds
+Val:  293.6599992060728 Objective upper bound:  410.6584461652019
+POA bound from iteration:  1.230306242933147
+Current best POA bound:  1.230306242933147
+poa_bound (using epsilon):  1.2303542500224942
+poa_bound (using oracle upper bound):  1.230306242933147
+Iterations:  8
+Main algorithm finished in  4379.3150062561035  seconds
+Discrete bid space version (CCE) skipped (pass --discrete to include it).
